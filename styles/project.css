@@ -6,7 +6,6 @@ body{
 
 .header-top{
     display: grid;
-    grid-template-rows: 1fr 1fr;
     align-items: center;
     border-color: black;
     border-width: 2px;
@@ -17,7 +16,7 @@ body{
 
 .header-section-1{
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 650px 1fr;
     padding: 4px;
     align-items: center;
     text-align: center;
@@ -26,6 +25,14 @@ body{
 .header-section-2{
     text-align: center;
     align-items: center;
+    text-align: center;
+}
+
+.header-box-2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    column-gap: 8px;
 }
 
 .search-bar{
@@ -38,6 +45,7 @@ body{
     font-size: 15px;
     font-family: 'Montserrat';
     font-weight: bold;
+    background-color: transparent;
 }
 
 
@@ -56,5 +64,37 @@ body{
     border-style: solid;
     border-color: black;
     display: grid;
-    grid-template-rows: 600px 1fr 1fr;
+    height: 650px;
+    position: relative;
+    max-width: 1335px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.landing-image{
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+
+.prev,
+.next{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.next{
+    right: 0;
+}
+
+.Whats-hot-header{
+    font-family: 'Eczar';
+    font-weight: 800;
 }
