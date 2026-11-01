@@ -8,7 +8,8 @@ body{
     display: grid;
     align-items: center;
     border-color: black;
-    border-width: 2px;
+    border-width: 0px;
+    border-bottom-width: 1px;
     border-style: solid;
     margin-bottom: 10px;
     padding: 4px;
@@ -16,16 +17,36 @@ body{
 
 .header-section-1{
     display: grid;
-    grid-template-columns: 1fr 650px 1fr;
+    grid-template-columns: 1fr 900px 1fr;
     padding: 4px;
     align-items: center;
     text-align: center;
 }
 
+.menu-icon,
+.cart-icon{
+    background-color: black;
+    border: none;
+    cursor: pointer;
+}
+
+.Stores-text{
+    color: black;
+    text-decoration: none;
+}
+
 .header-section-2{
-    text-align: center;
+    text-align: justify;
     align-items: center;
-    text-align: center;
+}
+
+.header-box-1{
+    display: grid;
+    grid-template-columns: 40px 50px;
+    column-gap: 20px;
+    padding: 6px;
+    text-align: start;
+    align-items: center;
 }
 
 .header-box-2{
@@ -33,6 +54,15 @@ body{
     grid-template-columns: 1fr 1fr;
     align-items: center;
     column-gap: 8px;
+}
+
+.header-box-3{
+    display: grid;
+    grid-template-columns: 40px 40px;
+    column-gap: 10px;
+    align-items: center;
+    text-align: end;
+    align-content: end;
 }
 
 .search-bar{
@@ -50,7 +80,7 @@ body{
 
 
 .Header-1{
-    font-family: 'Hepta Slab', 'Arial';
+    font-family: 'Capture it', 'Arial';
     font-weight: bold;
 }
 
@@ -60,9 +90,6 @@ body{
 }
 
 .landing{
-    border-width: 1px;
-    border-style: solid;
-    border-color: black;
     display: grid;
     height: 650px;
     position: relative;
@@ -74,7 +101,7 @@ body{
 .landing-image{
     width: 100%;
     height: 100%;
-    object-fit: fill;
+    object-fit: cover;
 }
 
 
@@ -95,6 +122,114 @@ body{
 }
 
 .Whats-hot-header{
-    font-family: 'Eczar';
+    font-family: 'Capture it';
     font-weight: 800;
+}
+
+.Whats-hot-tab{
+    height: 350px;
+    background-color: gray;
+    display: 1fr 1fr 1fr 1fr;
+    column-gap: 4px;
+}
+
+.Whats-hot-box{
+    width: 350px;
+    height: 350px;
+}
+
+.Whats-hot-image{
+    max-width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.catalogue-header{
+    display: grid;
+    grid-template-columns: 1fr 1fr;    
+    align-items: center;
+    text-align: start;
+    vertical-align: middle;
+    align-content: space-between;
+}
+
+.filter-div{
+    display: grid;
+    grid-template-columns: 24px 1fr;
+    vertical-align: middle;
+    align-items: center;
+}
+
+.filter-button{
+    vertical-align: middle;
+    align-items: baseline;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+}
+
+.filter-icon{
+    vertical-align: middle;
+}
+
+.filter-text{
+    vertical-align: middle;
+}
+
+.catalogue-header-sect-2{
+    display: grid;
+    grid-template-columns: 75px 75px;
+    align-items: center;
+    text-align: center;
+    justify-self: end;
+
+}
+
+.shoe-box{
+    width: 300px; 
+    height: 350px;
+    border: white solid 1px ;
+    display: grid;
+    grid-template-rows: 250px 1fr;
+}
+
+.shoe-box:hover{
+    cursor: pointer;
+}
+
+.shoes-div{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    row-gap: 10px;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.shoe-image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.15s;
+}
+
+.shoe-image:hover{
+    zoom: 1;
+}
+
+.shoes-info{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    justify-self: center;
+}
+
+.shoes-text{
+    font-weight: 800;
+    margin: 3px;
+}
+
+.shoes-link{
+    color: black;
+    text-decoration: none;
 }
