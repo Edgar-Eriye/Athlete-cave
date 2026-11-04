@@ -5,22 +5,19 @@ body{
 }
 
 .header-top{
-    display: grid;
-    align-items: center;
-    border-color: black;
-    border-width: 0px;
-    border-bottom-width: 1px;
-    border-style: solid;
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(233, 233, 233);
     margin-bottom: 10px;
     padding: 4px;
+    justify-content: center;
 }
 
 .header-section-1{
-    display: grid;
-    grid-template-columns: 1fr 900px 1fr;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
     padding: 4px;
-    align-items: center;
-    text-align: center;
 }
 
 .menu-icon,
@@ -35,25 +32,18 @@ body{
     text-decoration: none;
 }
 
-.header-section-2{
-    text-align: justify;
-    align-items: center;
-}
-
-.header-box-1{
-    display: grid;
-    grid-template-columns: 40px 50px;
-    column-gap: 20px;
-    padding: 6px;
-    text-align: start;
-    align-items: center;
-}
-
 .header-box-2{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
+    flex: 1;
+    justify-content: center;
     align-items: center;
-    column-gap: 8px;
+}
+
+.header-links{
+    display: inline-block;
+    margin-right: 30px;
+    color: black;
+    text-decoration: none;
 }
 
 .header-box-3{
@@ -66,7 +56,8 @@ body{
 }
 
 .search-bar{
-    width: 350px;
+    min-width: 0px;
+    max-width: 350px;
     height: 50px;
     padding: 10px;
     border-style: solid;
@@ -82,6 +73,7 @@ body{
 .Header-1{
     font-family: 'Capture it', 'Arial';
     font-weight: bold;
+    margin-right: 30px;
 }
 
 .dark-theme{
@@ -93,7 +85,7 @@ body{
     display: grid;
     height: 650px;
     position: relative;
-    max-width: 1335px;
+    max-width: 100%;
     margin: auto;
     overflow: hidden;
 }
@@ -129,7 +121,8 @@ body{
 .Whats-hot-tab{
     height: 350px;
     background-color: gray;
-    display: 1fr 1fr 1fr 1fr;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
     column-gap: 4px;
 }
 
@@ -139,10 +132,55 @@ body{
 }
 
 .Whats-hot-image{
-    max-width: 100%;
+    width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center top;
+}
+
+.offers-display{
+    background-color: gray;
+    color: white;
+    height: 19px;
+    padding: 20px 0px 20px 0px;
+    text-align: center;
+    align-items: end;
+    vertical-align: middle;
+    margin-top: 30px;
+}
+
+.brands-div{
+    width: 800px;
+    height: 200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 70px 70px;
+    column-gap: 10px;
+    row-gap: 10px;
+    align-content: center;
+
+}
+
+.brands-icon{
+    text-align: center;
+    align-items: center;
+    box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+}
+
+.brands-image{
+    height: 70%;
+    width: 70%;
+    object-fit: contain;
+}
+
+.opts{
+    border: none;
+    font-family: 'Montserrat';
+    font-size: 20px;
+    cursor: pointer;
 }
 
 .catalogue-header{
@@ -201,7 +239,7 @@ body{
 .shoes-div{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
-    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
     row-gap: 10px;
     text-align: center;
     margin-bottom: 8px;
@@ -232,4 +270,46 @@ body{
 .shoes-link{
     color: black;
     text-decoration: none;
+}
+
+.update{
+    background-color: rgb(63, 62, 62);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.update p{
+    font-weight: 900;
+    font-size:  26px;
+    color: white;
+}
+
+.update a{
+    color: rgb(95, 95, 95);
+    text-decoration: none;
+}
+
+
+.others{
+    background-color: gray;
+    background: image('images/nike-logo-in-clouds-4k-5l.jpg');
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-auto-rows: 1fr;
+    column-gap: 10px;
+    padding: 10px 10px;
+}
+
+.others p{
+    font-weight: bolder;
+}
+
+.others a{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    text-decoration: none;
+    color: black;
 }
