@@ -50,3 +50,26 @@ function nikeProductsFrontHTML(){
 }
 
 nikeProductsFrontHTML();
+
+
+export let productsDetails = {};
+export let productInfo = {};
+
+localStorage.setItem('productsDetails', JSON.stringify(productsDetails));
+
+
+document.querySelectorAll('.js-shoes-link').forEach((shoeLink) => {
+    shoeLink.addEventListener(
+        'click', () => {
+            productsDetails = productsNikeFront[8] /*( () => {
+                return productsNikeFront[9];
+            });*/
+
+            localStorage.setItem('productsDetails', JSON.stringify(productsDetails));
+            productInfo = JSON.parse(localStorage.getItem('productsDetails'))
+
+            console.log(productsDetails);
+            console.log(productInfo)
+        })
+}) 
+
