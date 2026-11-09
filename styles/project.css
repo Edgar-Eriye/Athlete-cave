@@ -313,3 +313,19 @@ body{
     text-decoration: none;
     color: black;
 }
+
+.random-button{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-family: 'Montserrat';
+    font-size: 15px;
+    color: white;
+    padding: 12px 12px 12px 12px;
+    background-color: black;
+    border-style: none;
+    font-weight: bold;
+    height: 50px;
+    border-radius: 25px;
+    cursor: pointer;
+}

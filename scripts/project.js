@@ -32,16 +32,18 @@ let HTML = ''
 function nikeProductsFrontHTML(){
     productsNikeFront.forEach(product => {
         HTML += `
-            <a href="products-page.html" class="shoes-link">
+            
                 <div class="shoe-box">
-                    <img src=${product.image} alt="" class="shoe-image">
-                    <div class="shoes-info">
-                        <p class="shoes-text">${product.name.shortName}</p>
-                        <p class="shoes-text">${product.factor}</p>
-                        <p class="shoes-text">$${product.priceCents}</p>
-                    </div>
+                    <a href="products-page.html?id=prod-quo" class="shoes-link">
+                        <img src=${product.image} alt="" class="shoe-image">
+                        <div class="shoes-info">
+                            <p class="shoes-text">${product.name.shortName}</p>
+                            <p class="shoes-text">${product.factor}</p>
+                            <p class="shoes-text">$${product.priceCents}</p>
+                        </div> 
+                    </a>
                 </div>
-            </a>
+           
         `
         return HTML;
     });
@@ -53,9 +55,6 @@ nikeProductsFrontHTML();
 
 
 export let productsDetails = {};
-export let productInfo = {};
-
-localStorage.setItem('productsDetails', JSON.stringify(productsDetails));
 
 
 document.querySelectorAll('.js-shoes-link').forEach((shoeLink) => {
@@ -65,11 +64,17 @@ document.querySelectorAll('.js-shoes-link').forEach((shoeLink) => {
                 return productsNikeFront[9];
             });*/
 
-            localStorage.setItem('productsDetails', JSON.stringify(productsDetails));
-            productInfo = JSON.parse(localStorage.getItem('productsDetails'))
+            //localStorage.setItem('productsDetails', JSON.stringify(productsDetails));
+            
+            return(productsDetails);
+        }
+    )
+    
+    return (productsDetails);
+    
+}); 
 
-            console.log(productsDetails);
-            console.log(productInfo)
-        })
-}) 
+localStorage.setItem("productdetes", JSON.stringify(productsDetails));
 
+
+console.log(productsDetails);
