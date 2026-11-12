@@ -7,10 +7,11 @@ inventory.innerHTML = `(${adidasProducts.length})`;
 let HTML = '';
 
 function renderPage() {
-    adidasProducts.forEach( product => {
+    adidasProducts.forEach( (product) => {
+        
         HTML += `
-            <a href="../products-page.html" class="shoes-link">
-                <div class="shoe-box">
+            <a href="../products-page.html" id="nav-link" class="shoes-link js-shoes-link">
+                <div class="shoe-box js-shoes-box">
                     <img src=${product.image} alt="" class="shoe-image">
                     <div class="shoes-info">
                         <p class="shoes-text">${product.name.shortName}</p>
@@ -20,11 +21,16 @@ function renderPage() {
                 </div>
             </a>
         `
-        return HTML;  
+
+        
+
+        //return HTML;  
     })
-    console.log(HTML)
+    //console.log(HTML);
 
 }
+
+
 
 renderPage();
 
@@ -32,3 +38,8 @@ let shoesGrid = document.querySelector('.js-shoes-grid');
 
 shoesGrid.innerHTML = HTML;
 
+const myLink = document.getElementById('nav-link');
+    myLink.addEventListener('click', () => { 
+        const userSession = adidasProducts[0];
+        localStorage.setItem("sharedUserData", JSON.stringify(userSession));
+    })

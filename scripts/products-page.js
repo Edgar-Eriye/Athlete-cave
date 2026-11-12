@@ -1,6 +1,3 @@
-import { productsNikeFront } from "../products/nike-products.js";
-
-
 const rawData = localStorage.getItem("sharedUserData");
 
 const userSession = JSON.parse(rawData);
@@ -11,7 +8,7 @@ let HTML = '';
 
 function renderProductsPage( ) {
     HTML += `
-            <a href="Athletes'-cave.html">
+    <a href="Athletes'-cave.html">
         <button class="back-button">Back</button>
     </a>
     <h1 class="product-name js-product-brand">${userSession.brand}</h1>

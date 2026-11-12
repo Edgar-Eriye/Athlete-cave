@@ -120,22 +120,58 @@ body{
 
 .Whats-hot-tab{
     height: 350px;
-    background-color: gray;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-columns: 320px 320px 320px 320px;
     column-gap: 4px;
+    justify-content: space-evenly;
 }
 
 .Whats-hot-box{
-    width: 350px;
+    width: 100%;
     height: 350px;
+    position: relative;
+}
+
+.Whats-hot-info {
+    position: absolute;
+    padding-bottom: 10px;
+    padding-left: 10px;   
+    padding-top: 5px; 
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.Whats-hot-info p {
+    font-weight: bold;
+    font-size: 24px;
+    margin: 0px;
+    margin-bottom: 5px;
+}
+.shop-now{
+    font-family: 'Montserrat';
+    font-size: 15px;
+    color: white;
+    padding: 8px 8px 8px 8px;
+    background-color: black;
+    border-style: none;
+    font-weight: bold;
+    height: 50px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.shop-now a {
+    text-decoration: none;
+    color: white;
 }
 
 .Whats-hot-image{
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center top;
 }
 
 .offers-display{
@@ -154,26 +190,29 @@ body{
     height: 200px;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
-    grid-template-rows: 70px 70px;
+    grid-template-rows: 100px 100px;
     column-gap: 10px;
     row-gap: 10px;
-    align-content: center;
-
+    justify-self: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
 }
 
 .brands-icon{
+    width: 200px;
+    height: 100px;
     text-align: center;
     align-items: center;
     box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.5);
     cursor: pointer;
     background-color: transparent;
-    border: none;
+    border: solid black 1px;
 }
 
 .brands-image{
-    height: 70%;
-    width: 70%;
-    object-fit: contain;
+    height: 100%;
+    width: 100%;
+    object-fit: scale-down;
 }
 
 .opts{
