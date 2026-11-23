@@ -1,6 +1,7 @@
 export const pumaProducts = [
         {
-        id: 'prod-1',
+        brand: 'PUMA',
+        id: 1,
         name: {
             shortName: 'Puma Stewie 5 Luminous',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -15,7 +16,7 @@ export const pumaProducts = [
         quantity: 0,
     },
         {
-        id: 'prod-1',
+        id: 2,
         name: {
             shortName: 'Puma MB.05 World Tour',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -29,8 +30,9 @@ export const pumaProducts = [
         },
         quantity: 0,
     },
-        {
-        id: 'prod-1',
+    {
+        brand: 'PUMA',
+        id: 3,
         name: {
             shortName: 'Puma MB World.01',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -44,9 +46,9 @@ export const pumaProducts = [
         },
         quantity: 0,
     },
-
-        {
-        id: 'prod-1',
+    {
+        brand: 'PUMA',
+        id: 4,
         name: {
             shortName: 'Puma x HYROX Deviate Nitro',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -60,8 +62,9 @@ export const pumaProducts = [
         },
         quantity: 0,
     },
-        {
-        id: 'prod-1',
+    {
+        brand: 'PUMA',
+        id: 5,
         name: {
             shortName: 'Puma Deviate Pure Nitro',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -75,8 +78,9 @@ export const pumaProducts = [
         },
         quantity: 0,
     },
-        {
-        id: 'prod-1',
+    {
+        brand: 'PUMA',
+        id: 6,
         name: {
             shortName: 'Puma Hali 1 Low',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -90,8 +94,9 @@ export const pumaProducts = [
         },
         quantity: 0,
     },
-        {
-        id: 'prod-1',
+    {
+        brand: 'PUMA',
+        id: 7,
         name: {
             shortName: 'Puma AG Football Boots',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -105,8 +110,9 @@ export const pumaProducts = [
         },
         quantity: 0,
     },
-        {
-        id: 'prod-1',
+    {
+        brand: 'PUMA',
+        id: 8,
         name: {
             shortName: 'Nike Jr Phantom 6 Low AG',
             longName: 'Nike Jr Phantom 6 Low Academy AG'

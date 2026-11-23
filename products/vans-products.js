@@ -1,8 +1,8 @@
 export const vansProducts = [
     {
         brand:'VANS',
-        index: 8,
-        id: 'prod-9',
+        index: 0,
+        id: 1,
         name: {
             shortName: 'VANSZA Knu Skool',
             longName: 'Vans VANSZA Knu Skool Mule'
@@ -20,7 +20,7 @@ export const vansProducts = [
     {
         brand:'VANS',
         index: 8,
-        id: 'prod-9',
+        id: 2,
         name: {
             shortName: 'Vans Sk8Hi Shoe',
             longName: 'Vans Sk8Hi Shoe'
@@ -38,7 +38,7 @@ export const vansProducts = [
     {
         brand:'VANS',
         index: 8,
-        id: 'prod-9',
+        id: 3,
         name: {
             shortName: 'Vans Skate Old Skool',
             longName: 'Vans Skate Old Skool Shoe'
@@ -53,4 +53,4 @@ export const vansProducts = [
         quantity: 0,
         inventory: 3
     }
-]
+];

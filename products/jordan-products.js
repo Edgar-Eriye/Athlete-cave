@@ -1,6 +1,7 @@
 export const jordanProducts = [
     {
-        id: 'prod-1',
+        brand: 'JORDAN',
+        id: 1,
         name: {
             shortName: 'Nike Jr Phantom 6 Low AG',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -15,7 +16,8 @@ export const jordanProducts = [
         quantity: 0,
     },
     {
-        id: 'prod-2',
+        brand: 'JORDAN',
+        id: 2,
         name: {
             shortName: 'Nike Jr Phantom 6 Low AG',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -30,7 +32,8 @@ export const jordanProducts = [
         quantity: 0,
     },
     {
-        id: 'prod-3',
+        brand: 'JORDAN',
+        id: 3,
         name: {
             shortName: 'Nike Jr Phantom 6 Low AG',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -45,7 +48,8 @@ export const jordanProducts = [
         quantity: 0,
     },
     {
-        id: 'prod-4',
+        brand: 'JORDAN',
+        id: 4,
         name: {
             shortName: 'Nike Jr Phantom 6 Low AG',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -60,7 +64,7 @@ export const jordanProducts = [
         quantity: 0,
     },
     {
-        id: 'prod-5',
+        id: 5,
         name: {
             shortName: 'Nike Jr Phantom 6 Low AG',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -75,7 +79,8 @@ export const jordanProducts = [
         quantity: 0,
     },
     {
-        id: 'prod-6',
+        brand: 'JORDAN',
+        id: 6,
         name: {
             shortName: 'Nike Jr Phantom 6 Low AG',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -90,7 +95,8 @@ export const jordanProducts = [
         quantity: 0,
     },
     {
-        id: 'prod-7',
+        brand: 'JORDAN',
+        id: 7,
         name: {
             shortName: 'Nike Jr Phantom 6 Low AG',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -104,4 +110,4 @@ export const jordanProducts = [
         },
         quantity: 0,
     }
-]
+];

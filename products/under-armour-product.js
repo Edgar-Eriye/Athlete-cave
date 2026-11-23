@@ -1,7 +1,7 @@
 export const underArmourProducts  = [
-        {
+    {
         brand: 'UNDER ARMOUR',
-        id: 'prod-1',
+        id: 1,
         name: {
             shortName: 'UA Velociti SPD 5',
             longName: 'Under Armour Velociti SPD 5'
@@ -15,9 +15,9 @@ export const underArmourProducts  = [
         },
         quantity: 0,
     },
-        {
+    {
         brand: 'UNDER ARMOUR',
-        id: 'prod-2',
+        id: 2,
         name: {
             shortName: 'UA Jet "25 ',
             longName: 'UA Jet "25'
@@ -31,9 +31,9 @@ export const underArmourProducts  = [
         },
         quantity: 0,
     },
-            {
+    {
         brand: 'UNDER ARMOUR',
-            id: 'prod-2',
+        id: 3,
         name: {
             shortName: 'UA Nova SlipSpeed',
             longName: 'UA Nova SlipSpeed'
@@ -49,7 +49,7 @@ export const underArmourProducts  = [
     },
     {
         brand: 'UNDER ARMOUR',
-        id: 'prod-3',
+        id: 4,
         name: {
             shortName: 'UA Ace Low 2',
             longName: 'UA Ace Low 2'
@@ -65,7 +65,7 @@ export const underArmourProducts  = [
     },
     {
         brand: 'UNDER ARMOUR',
-        id: 'prod-4',
+        id: 5,
         name: {
             shortName: 'UA D. Fox 3',
             longName: 'UA D. Fox 3'
@@ -81,7 +81,7 @@ export const underArmourProducts  = [
     },
     {
         brand: 'UNDER ARMOUR',
-        id: 'prod-5',
+        id: 6,
         name: {
             shortName: 'UA Lockdown 8',
             longName: 'UA Lockdown 8',
@@ -97,7 +97,7 @@ export const underArmourProducts  = [
     },
     {
         brand: 'UNDER ARMOUR',
-        id: 'prod-6',
+        id: 7,
         name: {
             shortName: 'UA Magnetico Elite 6',
             longName: 'UA Magnetico Elite 6 RCS FG'
@@ -113,7 +113,7 @@ export const underArmourProducts  = [
     },
     {
         brand: 'UNDER ARMOUR',
-        id: 'prod-7',
+        id: 8,
         name: {
             shortName: 'UA Surge 5',
             longName: 'UA Surge 5'
@@ -129,7 +129,7 @@ export const underArmourProducts  = [
     },
     {
         brand: 'UNDER ARMOUR',
-        id: 'prod-8',
+        id: 9,
         name: {
             shortName: 'UA Charged+ Chase',
             longName: 'UA Charged+ Chase'
@@ -145,7 +145,7 @@ export const underArmourProducts  = [
     },
     {
         brand: 'UNDER ARMOUR',
-        id: 'prod-9',
+        id: 10,
         name: {
             shortName: 'Nike Jr Phantom 6 Low AG',
             longName: 'Nike Jr Phantom 6 Low Academy AG'

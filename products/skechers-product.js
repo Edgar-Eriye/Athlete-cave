@@ -1,6 +1,7 @@
 export const skechersProducts = [
     {
-        id: 'prod-1',
+        brand: 'SKECHERS',
+        id: 1,
         name: {
             shortName: 'Nike Jr Phantom 6 Low AG',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -15,7 +16,8 @@ export const skechersProducts = [
         quantity: 0,
     },
     {
-    id: 'prod-1',
+    brand: 'SKECHERS',
+    id: 2,
     name: {
         shortName: 'Nike Jr Phantom 6 Low AG',
         longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -30,7 +32,8 @@ export const skechersProducts = [
     quantity: 0,
     },
     {
-    id: 'prod-1',
+    brand: 'SKECHERS',
+    id: 3,
     name: {
         shortName: 'Nike Jr Phantom 6 Low AG',
         longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -45,7 +48,8 @@ export const skechersProducts = [
     quantity: 0,
     },
     {
-    id: 'prod-1',
+        brand: 'SKECHERS',
+    id: 4,
     name: {
         shortName: 'Nike Jr Phantom 6 Low AG',
         longName: 'Nike Jr Phantom 6 Low Academy AG'

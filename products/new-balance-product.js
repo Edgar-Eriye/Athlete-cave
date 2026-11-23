@@ -1,7 +1,7 @@
 export const newBalanceProducts = [
     {
-        brand: 'NEW BALANCE',
-        id: 'prod-1',
+        brand: 'NEWBALANCE',
+        id: 1,
         name: {
             shortName: 'New Balance Fresh Foam 680v9',
             longName: 'New Balance Fresh Foam 680v9'
@@ -17,7 +17,7 @@ export const newBalanceProducts = [
     },
     {
         brand: 'NEW BALANCE',
-        id: 'prod-1',
+        id: 2,
         name: {
             shortName: 'New Balance 1080v15',
             longName: 'New Balance 1080v15'
@@ -33,7 +33,7 @@ export const newBalanceProducts = [
     },
     {
         brand: 'NEW BALANCE',
-        id: 'prod-1',
+        id: 3,
         name: {
             shortName: 'New Balance Ellipse',
             longName: 'New Balance Ellipse'
@@ -49,7 +49,7 @@ export const newBalanceProducts = [
     },
     {
         brand: 'NEW BALANCE',
-        id: 'prod-1',
+        id: 4,
         name: {
             shortName: 'New Balance 442 Team FG V3',
             longName: 'New Balance 442 Team FG V3'
@@ -65,7 +65,7 @@ export const newBalanceProducts = [
     },
     {
         brand: 'NEW BALANCE',
-        id: 'prod-1',
+        id: 5,
         name: {
             shortName: 'New Balance Furon Team FG V9',
             longName: 'New Balance Furon Team FG V9'
@@ -79,4 +79,4 @@ export const newBalanceProducts = [
         },
         quantity: 0,
     }
-]
+];

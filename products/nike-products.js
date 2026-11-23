@@ -2,7 +2,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 0,
-        id: 'prod-1',
+        id: 1,
         name: {
             shortName: 'Nike Jr Phantom 6 Low AG',
             longName: 'Nike Jr Phantom 6 Low Academy AG'
@@ -21,7 +21,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 1,
-        id: 'prod-2',
+        id: 2,
         name: {
             shortName: 'Nike Jr Phantom 6 High FG',
             longName: 'Nike Jr Phantom 6 High Academy FG'
@@ -39,7 +39,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 2,
-        id: 'prod-3',
+        id: 3,
         name: {
             shortName: 'Nike Jr Phantom 6 Low Easyon FG',
             longName: 'Nike Jr Phantom 6 Low Academy Easyon FG'
@@ -57,7 +57,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 3,
-        id: 'prod-4',
+        id: 4,
         name: {
             shortName: 'Nike Tiempo Maestro Academy FG',
             longName: 'Nike Tiempo Maestro Academy FG'
@@ -75,7 +75,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 4,
-        id: 'prod-5',
+        id: 5,
         name: {
             shortName: 'Nike Jr Phantom 6 Low Academy AG',
             longName: 'Nike Jr Phantom 6 Low Academy AG- Erling Haaland'
@@ -93,7 +93,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 5,
-        id: 'prod-6',
+        id: 6,
         name: {
             shortName: 'Nike Jr Phantom 6 Low Academy FGMG',
             longName: 'Nike Jr Phantom 6 Low Academy FGMG- NU4'
@@ -111,7 +111,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 6,
-        id: 'prod-7',
+        id: 7,
         name: {
             shortName: 'Nike Vapor 17 Elite SG',
             longName: 'Nike Vapor 17 Elite SG-PRO'
@@ -129,7 +129,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 7,
-        id: 'prod-8',
+        id: 8,
         name: {
             shortName: 'Nike Vapor 17 Elite AG',
             longName: 'Nike Vapor 17 Elite AG-PRO'
@@ -147,7 +147,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 8,
-        id: 'prod-9',
+        id: 9,
         name: {
             shortName: 'Nike Giannis Immortality 5',
             longName: 'Nike Vapor 17 Elite AG-PRO'
@@ -165,7 +165,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 9,
-        id: 'prod-10',
+        id: 10,
         name: {
             shortName: 'Nike Air Force 1 UG',
             longName: 'Nike Vapor 17 Elite AG-PRO'
@@ -183,7 +183,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 10,
-        id: 'prod-11',
+        id: 11,
         name: {
             shortName: 'Nike Air Max Moto 2k',
             longName: 'Nike Air Max Moto 2k'
@@ -201,7 +201,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 11,
-        id: 'prod-12',
+        id: 12,
         name: {
             shortName: 'Nike Air Liqiud Max',
             longName: 'Nike Air Liquid Max'
@@ -219,7 +219,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 12,
-        id: 'prod-13',
+        id: 13,
         name: {
             shortName: 'Nike Kobe III Low Protro',
             longName: 'Nike Kobe III Low Protro'
@@ -237,7 +237,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 13,
-        id: 'prod-14',
+        id: 14,
         name: {
             shortName: 'Nike Jr Superfly 11 Club FG',
             longName: 'Nike Jr Superfly 11 Club FGMG- Kylian Mbappe'
@@ -255,7 +255,7 @@ export const productsNikeFront = [
     {
         brand:'NIKE',
         index: 14,
-        id: 'prod-15',
+        id: 15,
         name: {
             shortName: 'Nike Air Zoom Pegasus 42',
             longName: 'Nike Air Zoom Pegasus 42 Gore-Tex'

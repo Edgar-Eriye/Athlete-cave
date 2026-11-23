@@ -7,22 +7,91 @@
     <title>Document</title>
 </head>
 <body class="js-body">
-    <div class="header-top">
-        <div class="header-section-1">
+    <nav class="navbar">
+        <div class="nav-item" id="products-menu">
+            <button class="products-button" aria-expanded="false">
+                Stores
+            </button>
 
-            <div class="header-box-2">
-                <a class="header-links" href="">Stores</a>
-                <a class="header-links" href="brands-page/all-brands-page.html">Brands</a>
-                <a class="header-links" href="">Shop By</a>
-                <a class="header-links" href="">Articles</a>
-                <h1 class="Header-1">Athletes' Cave</h1>
-                <a class="header-links" href="">Cart</a>
-                <a class="header-links" href="">Orders</a>
-                <a class="header-links" href="">Favorites</a>
-            </div>  
+            <div class="dropdown" id="dropdown">
+                <div class="dropdown-content">
+                    <div>
+                        <h4>Lagos</h4>
+                        <a href="">ICM</a>
+                        <a href="">Magodo</a>
+                        <a href="">Ikoyi</a>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
+
+        <div class="nav-item" id="products-menu">
+            <button class="products-button" aria-expanded="false">
+                Shop By
+            </button>
+
+            <div class="dropdown" id="dropdown">
+                <div class="dropdown-content">
+                    <div>
+                        <a href="">Sports</a>
+                        <a href="">Brands</a>
+                        <a href="">Trending</a>
+                        <a href="">Price</a>
+                        <a href="">Popularity</a>
+                    </div>
+
+                    <div>
+                        <h4>Featured</h4>
+                        <img src="images/JR+PHANTOM+6+HIGH+ACAD+FGMG+T.jpeg" alt="">
+                        <p>Discover our latest collections</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-item" id="products-menu">
+            <button class="products-button" aria-expanded="false">
+                Brands
+            </button>
+
+            <div class="dropdown" id="dropdown">
+                <div class="dropdown-content">
+                    <div>
+                        <a href="brands-page/all-brands-page.html">All</a>
+                        <a href="brands-page/adidas-page.html">Adidas</a>
+                        <a href="brands-page/new-balance-page.html">New Balance</a>
+                        <a href="brands-page/nike-page.html">Nike</a>
+                        <a href="brands-page/jordan-page.html">Jordan</a>
+
+                    </div>
+                    <div>
+                        <a href="brands-page/puma-page.html">Puma</a>
+                        <a href="brands-page/skechers-page.html">Skechers</a>
+                        <a href="brands-page/under-armour-page.html">Under Armour</a>
+                        <a href="brands-page/vans-page.html">Vans</a>
+                    </div>
+
+                    <div>
+                        <h4>Featured</h4>
+                        <img src="images/JR+PHANTOM+6+HIGH+ACAD+FGMG+T.jpeg" alt="">
+                        <p>Discover our latest collections</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+
+        <a href="">Deals & Collections</a>
+        <h1 class="Header-1">Athletes' Cave</h1>
+        
+        <a href="cart.html">Cart</a>
+        <a href="orders.html">Orders</a>
+        <a href="">Saved</a>
+        <a href="">Help</a>
+    </nav>
+
+    <div class="backdrop" id="backdrop"></div>
 
     <div class="landing">
         <div class="slide"><img src="images\wp2563252-wallpaper-adidas.jpg" alt="" class="landing-image"></div>
@@ -150,8 +219,10 @@
         <h1 class="Whats-hot-header">Nike</h1>
 
         <div class="shoes-div">
-            <a href="products-page.html" id="nav-link" class="shoes-link js-shoes-link">
-            <div class="shoe-box">
+            <a href="" id="nav-link" class="shoes-link js-shoes-link">
+            <div class="shoe-box js-shoe-box" onclick="
+                    viewProduct('prod-1');
+                ">
                 <img src="images\JR+PHANTOM+6+LOW+ACAD+AG+T.jpeg" alt="" class="shoe-image">
                 <div class="shoes-info">
                     <p class="shoes-text">Phantom 6 Low Academy AG</p>
@@ -160,14 +231,16 @@
                 </div>
             </div>
             </a>
-            <div class="shoe-box">
+            <div class="shoe-box js-shoe-box" onclick="
+                viewProduct('prod-2');
+            ">
                 <img src="images\JR+PHANTOM+6+HIGH+ACAD+FGMG+T.jpeg" alt="" class="shoe-image">
                 <div>
                     <p class="shoes-text">Nike Jr Phantom 6</p>
                     <p>$69.03</p>
                 </div>
             </div>
-            <div class="shoe-box">
+            <div class="shoe-box js-shoe-box">
                 <img src="images\VAPOR+17+ELITE+AG-PRO.jpeg" alt="" class="shoe-image">
                 <div>
                     <p class="shoes-text">Nike Vapor 17 Elite AG</p>
@@ -536,4 +609,3 @@
 </html>
 
 <script src="scripts/project.js" type="module"></script>
-<script src="scripts/products-page.js" type="module</script>

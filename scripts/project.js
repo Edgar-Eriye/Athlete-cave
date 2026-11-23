@@ -1,14 +1,3 @@
-import { productsNikeFront } from "../products/nike-products.js";
-
-const themeElement = document.querySelector('.js-theme');
-const bodyElement = document.querySelector('.js-body');
-const storeTextElement = document.querySelector('.js-store-text');
-const shopMoreElement = document.querySelector('.js-shop-more');
-const shoesLinkElement = document.querySelector('.js-shoes-link');
-const optionsElement = document.querySelector('.js-opts');
-const brandOptionsElement = document.querySelector('.js-brand-options');
-
-
 let current = 0;
 const slides = document.querySelectorAll('.slide');
 function showSlide(n) {
@@ -25,56 +14,112 @@ showSlide(0);
 
 setInterval(() => moveSlide(1), 4000);
 
-brandOptionsElement.innerHTML = optionsElement.innerHTML.option;
+/*
+const menu = document.getElementById('products-menu');
+const button = document.getElementById('products-button');
+const backdrop = document.getElementById('backdrop');
 
-let HTML = ''
 
-function nikeProductsFrontHTML(){
-    productsNikeFront.forEach(product => {
-        HTML += `
-            
-                <div class="shoe-box">
-                    <a href="products-page.html?id=prod-quo" class="shoes-link">
-                        <img src=${product.image} alt="" class="shoe-image">
-                        <div class="shoes-info">
-                            <p class="shoes-text">${product.name.shortName}</p>
-                            <p class="shoes-text">${product.factor}</p>
-                            <p class="shoes-text">$${product.priceCents}</p>
-                        </div> 
-                    </a>
-                </div>
-           
-        `
-        return HTML;
-    });
-
-        console.log(HTML)
+function openMenu() {
+    menu.classList.add("active");
+    backdrop.classList.add("active");
+    button.setAttribute("aria-expanded", "true");
 }
 
-nikeProductsFrontHTML();
+
+function closeMenu() {
+    menu.classList.remove("active");
+    backdrop.classList.remove("active");
+    button.setAttribute("aria-expanded", "false");
+}
+
+//Open when hovering
+menu.addEventListener("mouseenter", openMenu);
 
 
-export let productsDetails = {};
+//Close when leaving the entire menu area
+menu.addEventListener("mouseleave", closeMenu);
+
+//Click support for mobile
+button.addEventListener('click', () => {
+    if (menu.classList.contains('active')) {
+        closeMenu();
+    }
+
+    else {
+        openMenu();
+    }
+});
+
+//Close when clicking outside
+backdrop.addEventListener('click', closeMenu);
 
 
-document.querySelectorAll('.js-shoes-link').forEach((shoeLink) => {
-    shoeLink.addEventListener(
-        'click', () => {
-            productsDetails = productsNikeFront[8] /*( () => {
-                return productsNikeFront[9];
-            });*/
+//Close with escape
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+        closeMenu();
+    }
+})*/
 
-            //localStorage.setItem('productsDetails', JSON.stringify(productsDetails));
-            
-            return(productsDetails);
+const navItems = document.querySelectorAll('.nav-item');
+const backdrop = document.querySelector('.backdrop');
+
+function closeAllMenus() {
+    navItems.forEach( item => {
+        item.classList.remove('active');
+        const button = item.querySelector('.products-button');
+        button.setAttribute("aria-expanded", "false"); 
+    });
+    
+    backdrop.classList.remove("active");
+}
+
+function openMenu(item) {
+    closeAllMenus();
+
+    item.classList.add("active");
+
+    const button = item.querySelector(".products-button");
+
+    button.setAttribute("aria-expanded", "true");
+
+    backdrop.classList.add("active");
+};
+
+navItems.forEach(item => {
+    const button = item.querySelector(".products-button");
+
+    //Open on hover
+    item.addEventListener("mouseenter", () => {
+        if (window.matchMedia("(hover:hover)").matches) {
+            openMenu(item);
         }
-    )
-    
-    return (productsDetails);
-    
-}); 
+    });
 
-localStorage.setItem("productdetes", JSON.stringify(productsDetails));
+    //Close when leaving the navigation item
+    item.addEventListener("mouseleave", () => {
+        if(window.matchMedia("(hover:hover)").matches) {
+            closeAllMenus();
+        }
+    });
 
+    //Open and close on click
+    button.addEventListener("click", () => {
+        if (item.classList.contains("active")) {
+            closeAllMenus();
+        }
 
-console.log(productsDetails);
+        else {
+            openMenu(item);
+        }
+    });
+});
+
+//Close when clicking outside
+backdrop.addEventListener("click", closeAllMenus);
+
+//Close with Escape
+document.addEventListener("keydown", (e) => {
+    if(e.key === "Escape") closeAllMenus();
+})

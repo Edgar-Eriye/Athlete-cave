@@ -1,17 +1,100 @@
-const rawData = localStorage.getItem("sharedUserData");
+import { nikeProducts, adidasProducts , pumaProducts, vansProducts, underArmourProducts, skechersProducts, newBalanceProducts, jordanProducts } from "../products/products.js";
 
-const userSession = JSON.parse(rawData);
+const params = new URLSearchParams(window.location.search);
 
-console.log(userSession);
+const brand = params.get('brand');
+const productId = Number(params.get("id"));
+
+const databases = {
+    nike: nikeProducts,
+    adidas: adidasProducts,
+    puma: pumaProducts,
+    newbalance: newBalanceProducts,
+    vans: vansProducts,
+    skechers: skechersProducts,
+    underarmour: underArmourProducts,
+    jordan: jordanProducts
+};
+
+const selectedDatabase = databases[brand];
+
+const product = selectedDatabase?.find(item => item.id === productId);
 
 let HTML = '';
 
-function renderProductsPage( ) {
-    HTML += `
-    <a href="Athletes'-cave.html">
-        <button class="back-button">Back</button>
-    </a>
-    <h1 class="product-name js-product-brand">${userSession.brand}</h1>
+const bodyElement = document.querySelector('.js-body');
+
+const shippingPrices = {
+    today: 9.00,
+    tomorrow: 7.99,
+    nextWeek: 6.00
+};
+
+if (product && bodyElement) {
+    bodyElement.innerHTML += `
+
+    <div class="dropdown js-dropdown">
+        <div>
+        <img src="${product.image}" class="dropdown-image" alt="">
+        </div>
+        <div>
+        <h3>${product.name.longName} Added To Cart</h3>
+        
+        </div>
+        <div class="sect-3">
+        <button class="back-button js-close-button">
+            <img src="icons/close_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg">
+        </button>
+        <button class="view-cart js-view-orders">View Cart</button>
+        </div>
+    </div>
+    
+    <div class="checkout js-checkout">
+        <div class="checkout-header">
+            <h1>${product.name.longName}</h1>
+            <button class="close js-close">
+                <img src="icons/close_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="" class"close-image">
+            </button>
+        </div>
+
+        <div class="checkout-info"> 
+            <img src="${product.image}" alt="" class="checkout-image">
+            <div>
+                <h3>Quantity</h3>
+                <p>
+                    <button class="reduce-button">
+                        <img src="images/add_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png">
+                    </button> 
+
+                    <span class="js-quantity"></span> 
+
+                    <button class="increase-button">
+                        <img src="images/add_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png">
+                    </button> 
+                </p>
+                <h3>Size</h3>
+                <h3>Price</h3>
+                <p class="ordinary-price">$${product.priceCents}</p>
+                <h3>Shipping</h3>
+                    <p>$${shippingPrices.today.toFixed(2)}</p>
+                <h3>Total Price</h3>
+                <p>$${(product.priceCents + shippingPrices.today).toFixed(2)}</p>
+                <button class="product-buttons js-place-order">Place Order</button>
+                
+            </div>
+            <div>
+                <h1>Description</h1>
+            </div>
+        </div>
+    </div>
+
+
+    <button class="back-button js-back-button">Back</button>
+    <button class="products-button">
+        <img src="images/shopping_cart_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" class="add-icon">
+    </button>
+
+    <h1 class="product-name js-product-brand">${product.brand}</h1>
 
     <section class="product-info">
         <div class="product-image-box">
@@ -21,19 +104,17 @@ function renderProductsPage( ) {
             <button class="save-button">
                 <img src="icons/star_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="" class="add-icon">
             </button>
-            <img src="${userSession.image}" alt="" class="product-image js-product-image">
+            <img src="${product.image}" alt="" class="product-image js-product-image">
             
         </div>
         <div>
             <h1 class="product-title js-product-title">
-                ${userSession.name.longName}
-                 <span class="inventory-amount js-inventory-amount">(${userSession.inventory})</span>
+                ${product.name.longName}
+                 <span class="inventory-amount js-inventory-amount">(${product.inventory})</span>
             </h1>
-            
-            <p class="product-text">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere ab dolore impedit adipisci iste aperiam numquam expedita nostrum, blanditiis rem repudiandae voluptatum. Eligendi dolor ut impedit animi expedita iusto vero.</p>
 
             <div class="product-options">
-                <button class="product-buttons">
+                <button class="product-buttons js-buy-now">
                     Buy Now
                 </button>
                 <button class="product-buttons">
@@ -51,12 +132,12 @@ function renderProductsPage( ) {
 
             <p>
                 <b>REVIEWS</b>
-                <p>${userSession.ratings.reviews}</p>
+                <p>${product.ratings.reviews}</p>
             </p>
 
             <p>
                 <b>OVERALL</b>
-                <p>${userSession.ratings.rating}</p>
+                <p>${product.ratings.rating}</p>
             </p>
 
             <p>
@@ -65,7 +146,7 @@ function renderProductsPage( ) {
             </p>
 
             <p><b>KNOWN BEST FOR</b></p>
-            <p><b>${userSession.factor}</b></p>
+            <p><b>${product.factor}</b></p>
         </div>
     </section>
 
@@ -73,16 +154,120 @@ function renderProductsPage( ) {
         <a href="" class="Subscribe-link">Subscribe to the Athletes' Cave membership and get up to 25% discounts off incoming drops
             . Join now &#10095;
         </a>
-        <button class="add-to-cart">Add to cart</button>
+        <button class="add-to-cart js-add-to-cart">Add to cart</button>
     </footer>
     `;
-
-    return HTML;
 }
 
-renderProductsPage();
+else {
+    bodyElement.innerHTML = `
+        <button class="back-button js-back-button">Back</button>
+        <h2> Product Not Found </h2>`;
+}
 
-document.querySelector('.js-body').innerHTML += HTML;
+const viewOrdersButton = document.querySelector('.js-view-orders');
+viewOrdersButton.addEventListener('click', () => {
+    window.location.href = '../cart.html';
+})
 
-console.log('No object data found in Storage');
-  
+const backButton = document.querySelector('.js-back-button');
+
+const checkoutElement = document.querySelector('.js-checkout')
+
+backButton.addEventListener('click', () => {
+    window.history.back();
+});
+
+
+const dropDownElement = document.querySelector('.js-dropdown');
+const closeDropdown = document.querySelector('.js-close-button');
+
+document.querySelector('.js-place-order').addEventListener('click', () => {
+    dropDownElement.classList.add('visible');
+    dropDownElement.classList.add('animate');
+    addToCart();
+})
+
+export function addToCart() {
+    const cart = JSON.parse(localStorage.getItem("cart"));
+    dropDownElement.classList.add('visible');
+    dropDownElement.classList.add('animate');
+    product.quantity = productQuantity;
+    cart.push(product);
+    console.log(cart);
+
+    return localStorage.setItem("cart", JSON.stringify(cart));
+};
+
+document.querySelector('.js-add-to-cart').addEventListener('click', () => {
+    addToCart();
+});
+
+
+closeDropdown.addEventListener('click', () => {
+    dropDownElement.classList.remove('visible');
+    dropDownElement.classList.remove('animate');
+
+})
+
+
+
+const buyNow = document.querySelector('.js-buy-now');
+
+buyNow.addEventListener('click', () => {
+    checkoutElement.classList.add('visible');
+})
+
+document.querySelector('.js-close').addEventListener(
+    'click', () => {
+        checkoutElement.classList.remove('visible')
+    }
+);
+
+
+let productQuantity = 0;
+console.log(productQuantity);
+
+let orderQuantity = document.querySelector('.js-quantity');
+orderQuantity.innerText += productQuantity;
+
+const increaseButton = document.querySelector('.increase-button');
+const reduceButton = document.querySelector('.reduce-button');
+
+function increaseQuantity() {
+    if(productQuantity < product.inventory) {
+        productQuantity +=1;
+        orderQuantity.innerText = productQuantity;
+    }
+
+    else {
+        productQuantity += 0;
+        orderQuantity.innerText = productQuantity;
+    }
+
+
+};
+
+function reduceQuantity() {
+    if(productQuantity > 0) {
+        productQuantity -=1;
+        orderQuantity.innerText = productQuantity;
+    }
+
+    else {
+        productQuantity -= 0;
+        orderQuantity.innerText = productQuantity;
+    }
+};
+
+increaseButton.addEventListener(
+    'click', () => {
+        increaseQuantity();
+    }
+);
+
+reduceButton.addEventListener(
+    'click', () => {
+        reduceQuantity();
+    }
+);

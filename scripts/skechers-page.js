@@ -1,4 +1,4 @@
-import { skechersProducts } from "../products/skechers-product.js";
+import { skechersProducts } from "../products/products.js";
 
 let inventory = document.querySelector('.js-total-inventory');
 
@@ -7,10 +7,13 @@ inventory.innerHTML = `(${skechersProducts.length})`;
 let HTML = '';
 
 function renderPage() {
-    skechersProducts.forEach( product => {
+    skechersProducts.forEach( (product) => {
+        
         HTML += `
-            <a href="../products-page.html" class="shoes-link">
-                <div class="shoe-box">
+                <div class="shoe-box js-shoe-box" data-id="${product.id}">
+                    <button class="add-to-cart">
+                    <img src="../images/shopping_cart_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" class="cart-image">
+                    </button>
                     <img src=${product.image} alt="" class="shoe-image">
                     <div class="shoes-info">
                         <p class="shoes-text">${product.name.shortName}</p>
@@ -18,13 +21,18 @@ function renderPage() {
                         <p class="shoes-text">$${product.priceCents}</p>
                     </div>
                 </div>
-            </a>
-        `
-        return HTML;  
+        `;
+ 
     })
-    console.log(HTML)
+    //console.log(HTML);
 
 }
+
+document.querySelector('.js-back').addEventListener(
+    'click', () => {
+        window.history.back();
+    }
+);
 
 renderPage();
 
@@ -32,3 +40,12 @@ let shoesGrid = document.querySelector('.js-shoes-grid');
 
 shoesGrid.innerHTML = HTML;
 
+shoesGrid.addEventListener('click', (event) => {
+    const button = event.target.closest(".js-shoe-box");
+
+    if(!button) return;
+
+    const productId = button.dataset.id;
+
+    window.location.href = `../products-page.html?brand=skechers&id=${productId}`;
+});

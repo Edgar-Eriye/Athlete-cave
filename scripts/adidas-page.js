@@ -10,27 +10,29 @@ function renderPage() {
     adidasProducts.forEach( (product) => {
         
         HTML += `
-            <a href="../products-page.html" id="nav-link" class="shoes-link js-shoes-link">
-                <div class="shoe-box js-shoes-box">
-                    <img src=${product.image} alt="" class="shoe-image">
+                <div class="shoe-box js-shoe-box" data-id="${product.id}">
+                <img src=${product.image} alt="" class="shoe-image">
+                <button class="add-to-cart">
+                    <img src="../images/shopping_cart_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" class="cart-image">
+                </button>
                     <div class="shoes-info">
                         <p class="shoes-text">${product.name.shortName}</p>
                         <p class="shoes-text">${product.factor}</p>
                         <p class="shoes-text">$${product.priceCents}</p>
                     </div>
                 </div>
-            </a>
-        `
-
-        
-
-        //return HTML;  
+        `;
+ 
     })
     //console.log(HTML);
 
 }
 
-
+document.querySelector('.js-back').addEventListener(
+    'click', () => {
+        window.history.back();
+    }
+);
 
 renderPage();
 
@@ -38,8 +40,12 @@ let shoesGrid = document.querySelector('.js-shoes-grid');
 
 shoesGrid.innerHTML = HTML;
 
-const myLink = document.getElementById('nav-link');
-    myLink.addEventListener('click', () => { 
-        const userSession = adidasProducts[0];
-        localStorage.setItem("sharedUserData", JSON.stringify(userSession));
-    })
+shoesGrid.addEventListener('click', (event) => {
+    const button = event.target.closest(".js-shoe-box");
+
+    if(!button) return;
+
+    const productId = button.dataset.id;
+
+    window.location.href = `../products-page.html?brand=adidas&id=${productId}`;
+});

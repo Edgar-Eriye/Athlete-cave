@@ -496,4 +496,5 @@ export const allProducts = [
         },
         quantity: 0,
     },
-]
+];
+

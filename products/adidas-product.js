@@ -3,7 +3,7 @@ export const adidasProducts = [
         number: 0,
         index: 0,
         brand: 'ADIDAS',
-        id: 'prod-1',
+        id: 1,
         name: {
             shortName: 'Adidas AE Adifoam Mule',
             longName: 'Adidas Anthony Edwards Adifoam Mule Black'
@@ -21,7 +21,7 @@ export const adidasProducts = [
         number: 1,
         index: 1,
         brand: 'ADIDAS',
-        id: 'prod-2',
+        id: 2,
         name: {
             shortName: 'Adidas F50 Sparkfusion FG',
             longName: 'Adidas F50 Sparkfusion League Midcut Firm Ground - Artificial Grass Soccer Cleats'
@@ -39,7 +39,7 @@ export const adidasProducts = [
         number: 2,
         index: 2,
         brand: 'ADIDAS',
-        id: 'prod-3',
+        id: 3,
         name: {
             shortName: 'Adidas Copa Pure IV FG',
             longName: 'Adidas Copa Pure IV League Firm Ground Soccer Cleats'
@@ -57,7 +57,7 @@ export const adidasProducts = [
         number: 0,
         index: 3,
         brand: 'ADIDAS',
-        id: 'prod-4',
+        id: 4,
         name: {
             shortName: 'Adidas Predator Elite FG',
             longName: 'Adidas Predator Elite Fold-Over Tongue Firm Ground Soccer Cleats'
@@ -75,7 +75,7 @@ export const adidasProducts = [
         number: 0,
         index: 4,
         brand: 'ADIDAS',
-        id: 'prod-5',
+        id: 5,
         name: {
             shortName: 'Adidas F50 Hyperfast FG',
             longName: 'Adidas Predator Elite Fold-Over Tongue Firm Ground Soccer Cleats'
@@ -93,7 +93,7 @@ export const adidasProducts = [
         number: 0,
         index: 5,
         brand: 'ADIDAS',
-        id: 'prod-6',
+        id: 6,
         name: {
             shortName: 'Adidas Samba OG Shoes',
             longName: 'Adidas Predator Elite Fold-Over Tongue Firm Ground Soccer Cleats'
@@ -111,7 +111,7 @@ export const adidasProducts = [
         number: 0,
         index: 6,
         brand: 'ADIDAS',
-        id: 'prod-7',
+        id: 7,
         name: {
             shortName: 'Adidas Dame X Shoes',
             longName: 'Adidas Predator Elite Fold-Over Tongue Firm Ground Soccer Cleats'
@@ -129,7 +129,7 @@ export const adidasProducts = [
         number: 0,
         index: 7,
         brand: 'ADIDAS',
-        id: 'prod-8',
+        id: 8,
         name: {
             shortName: 'Adidas Crazy Energy Shoes',
             longName: 'Adidas Predator Elite Fold-Over Tongue Firm Ground Soccer Cleats'
@@ -147,7 +147,7 @@ export const adidasProducts = [
         number: 0,
         index: 8,
         brand: 'ADIDAS',
-        id: 'prod-9',
+        id: 9,
         name: {
             shortName: 'Adidas AE3 Shoes',
             longName: 'Adidas Predator Elite Fold-Over Tongue Firm Ground Soccer Cleats'
@@ -161,4 +161,4 @@ export const adidasProducts = [
         },
         quantity: 0,
     }
-]
+];
