@@ -7,6 +7,10 @@
     <title>Document</title>
 </head>
 <body class="js-body">
+    <div class="popup">
+
+    </div>
+
     <nav class="navbar">
         <div class="nav-item" id="products-menu">
             <button class="products-button" aria-expanded="false">
@@ -87,15 +91,25 @@
         
         <a href="cart.html">Cart</a>
         <a href="orders.html">Orders</a>
-        <a href="">Saved</a>
+        <a href="saves.html">Saved</a>
         <a href="">Help</a>
     </nav>
 
     <div class="backdrop" id="backdrop"></div>
 
     <div class="landing">
-        <div class="slide"><img src="images\wp2563252-wallpaper-adidas.jpg" alt="" class="landing-image"></div>
-        <div class="slide"><img src="images/nike-logo-in-clouds-4k-5l.jpg" alt="" class="landing-image"></div>
+        <div class="slide">
+            <img src="images/NBA_MERCH.jpg" alt="" class="landing-image">
+            <div class="landing-description">
+                <h2>Check out our upcoming collection on sports goods</h2>
+            </div>
+        </div>
+        <div class="slide">
+            <img src="images/wc26_ball.jpg" alt="" class="landing-image">
+            <div class="landing-description">
+                <h2>Check out the Adidas Trionda and more from the WC 26 pack</h2>
+            </div>
+        </div>
         <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
         <button class="next" onclick="moveSlide(1)">&#10095;</button>
 
@@ -107,7 +121,7 @@
                 <div class="Whats-hot-info">
                     <p>New Balance 530s</p>
                     <button class="shop-now">
-                        <a href="products-page.html">Shop Now</a>
+                        <a href="brands-page/new-balance-page.html">Shop Now</a>
                     </button>
                 </div>
                 <img src="images/mr530asm_nb_02_i.jpg" alt="" class="Whats-hot-image">
@@ -118,7 +132,7 @@
                 <div class="Whats-hot-info">
                     <p>Puma Hali 1s</p>
                     <button class="shop-now">
-                        <a href="products-page.html">Shop Now</a>
+                        <a href="brands-page/puma-page.html">Shop Now</a>
                     </button>
                 </div>
                 <img src="images/Hali-1-Low-Basketball-Shoes-Unisex.jpeg" alt="" class="Whats-hot-image">
@@ -128,7 +142,7 @@
                 <div class="Whats-hot-info">
                     <p>VANSZA Knu Skool Mule</p>
                     <button class="shop-now">
-                        <a href="products-page.html">Shop Now</a>
+                        <a href="brands-page/vans-page.html">Shop Now</a>
                     </button>
                 </div>
                 <img src="images/VANSZA-Knu-Skool-Mule-VANS-HERO.jpeg" alt="" class="Whats-hot-image">
@@ -138,7 +152,7 @@
                 <div class="Whats-hot-info">
                     <p>Jordan 4 Retro</p>
                     <button class="shop-now">
-                        <a href="products-page.html">Shop Now</a>
+                        <a href="brands-page/jordan-page.html">Shop Now</a>
                     </button>
                 </div>
                 <img src="images/JORDAN+4+RETRO+(PS).jpeg" alt="" class="Whats-hot-image">
@@ -219,7 +233,7 @@
         <h1 class="Whats-hot-header">Nike</h1>
 
         <div class="shoes-div">
-            <a href="" id="nav-link" class="shoes-link js-shoes-link">
+            <a href="brands-page/nike-page.html" class="shoes-link js-shoes-link">
             <div class="shoe-box js-shoe-box" onclick="
                     viewProduct('prod-1');
                 ">
@@ -231,7 +245,7 @@
                 </div>
             </div>
             </a>
-            <div class="shoe-box js-shoe-box" onclick="
+            <div class="shoe-box js-shoe-box " data-brand="Nike" onclick="
                 viewProduct('prod-2');
             ">
                 <img src="images\JR+PHANTOM+6+HIGH+ACAD+FGMG+T.jpeg" alt="" class="shoe-image">
@@ -554,11 +568,15 @@
     </section>
     
     <section class="update">
-        <p>Coming soon</p>
+        <div>
+        <p class="top">Coming soon</p>
+
         <p>
-            <a href="">Subscribe to our e-mail</a> list to gain access to the pre-order membership and save up to 30% on 
+            <a href="">Subscribe to our e-mail list</a> to gain access to the pre-order membership and save up to 30% on 
             the upcoming drop. Don't miss out
         </p>
+        </div>
+
     </section>
     
     <section class="others">
@@ -603,7 +621,27 @@
         <p>Athletes' Cave 2022. All rights reserved.</p>
     </section>
 
-    
+    <!-- Slider main container -->
+<div class="swiper">
+  <!-- Additional required wrapper -->
+  <div class="swiper-wrapper">
+    <!-- Slides -->
+    <div class="swiper-slide">Slide 1</div>
+    <div class="swiper-slide">Slide 2</div>
+    <div class="swiper-slide">Slide 3</div>
+    ...
+  </div>
+  <!-- If we need pagination -->
+  <div class="swiper-pagination"></div>
+
+  <!-- If we need navigation buttons -->
+  <div class="swiper-button-prev"></div>
+  <div class="swiper-button-next"></div>
+
+  <!-- If we need scrollbar -->
+  <div class="swiper-scrollbar"></div>
+</div>
+
     
 </body>
 </html>

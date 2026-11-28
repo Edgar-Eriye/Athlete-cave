@@ -178,6 +178,13 @@ body{
     animation: dropDownSlider 0.2s;
 }
 
+.close{
+    cursor: pointer;
+    background-color: black;
+    border-style: none;
+    width: 50px;
+    height: 50px;
+}
 
 .dropdown{
     padding: 10px;

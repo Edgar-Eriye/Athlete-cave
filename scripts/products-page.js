@@ -90,7 +90,7 @@ if (product && bodyElement) {
 
 
     <button class="back-button js-back-button">Back</button>
-    <button class="products-button">
+    <button class="products-button js-view-orders">
         <img src="images/shopping_cart_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" class="add-icon">
     </button>
 
@@ -165,9 +165,11 @@ else {
         <h2> Product Not Found </h2>`;
 }
 
-const viewOrdersButton = document.querySelector('.js-view-orders');
-viewOrdersButton.addEventListener('click', () => {
-    window.location.href = '../cart.html';
+const viewOrdersButton = document.querySelectorAll('.js-view-orders');
+viewOrdersButton.forEach(button => {
+    button.addEventListener('click', () => {
+        window.location.href = '../cart.html';
+    });
 })
 
 const backButton = document.querySelector('.js-back-button');
@@ -185,22 +187,50 @@ const closeDropdown = document.querySelector('.js-close-button');
 document.querySelector('.js-place-order').addEventListener('click', () => {
     dropDownElement.classList.add('visible');
     dropDownElement.classList.add('animate');
-    addToCart();
+    addToCart(product.id);
 })
 
-export function addToCart() {
+export function addToCart(productId) {
+    let matchingItem;
+    product.quantity = productQuantity;
+
     const cart = JSON.parse(localStorage.getItem("cart"));
+
+    cart.forEach(item => {
+        if (productId === item.id) {
+            matchingItem = item;
+        }
+    })
+
+    if(matchingItem){
+        matchingItem.quantity += 1;
+    }
+
+    else {
+        cart.push(product);
+    }
+
     dropDownElement.classList.add('visible');
     dropDownElement.classList.add('animate');
-    product.quantity = productQuantity;
-    cart.push(product);
+    
     console.log(cart);
 
     return localStorage.setItem("cart", JSON.stringify(cart));
 };
 
+export function placeOrder() {
+    const cart = JSON.parse(localStorage.getItem("cart"));
+
+    const orders = [];
+
+    orders.push(product);
+
+    localStorage.setItem('Orders', JSON.stringify(orders));
+    console.log(orders);
+}
+
 document.querySelector('.js-add-to-cart').addEventListener('click', () => {
-    addToCart();
+    addToCart(product.id);
 });
 
 

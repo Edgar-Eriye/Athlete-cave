@@ -2,14 +2,19 @@ const cart = JSON.parse(localStorage.getItem("cart"));
 let HTML = '';
 
 let subTotal = 0;
+let itemPrice = 0;
+let total = 0;
+let shipping = 0;
 
-if(cart) {
     console.log(cart);
 
     function renderPage() {
         const newCart = JSON.parse(localStorage.getItem("cart"))
         localStorage.setItem("cart", JSON.stringify(cart));
+
         newCart.forEach((product) => {
+            itemPrice = (product.priceCents/ 100);
+
             HTML += `
                 <div class="item">
                     <div class="properties">
@@ -18,16 +23,14 @@ if(cart) {
 
                     <div class="properties">
                         <h2 class="product-name">${product.name.shortName}</h2>
-                        <p>$78.33 Shipping included</p>
-                        <p>Maroon</p>
+                        <p>$${itemPrice} Shipping included</p>
+                        <p>${product.color}</p>
                         <h4>Size</h4>
                         <p>44</p>
                         <p>Quantity</p>
                         <select name="" id=""></select>
 
-                        <button class="remove-item js-remove-button" onclick="
-                            
-                        ">Remove Item From Cart</button>
+                        <button class="remove-item js-remove-button">Remove Item From Cart</button>
                     </div>
 
                     <div class="properties"></div>
@@ -35,15 +38,16 @@ if(cart) {
             `;
 
             subTotal += (product.priceCents / 100);
-            console.log(subTotal);
-        })
-    }
-    renderPage();
-}
+            total = (subTotal + shipping);
+            console.log(subTotal);    
 
-else {
-    console.log('No data found in Object Storage');
-}
+        })
+
+    }
+
+    renderPage();
+
+
 
 
 const cartElement = document.querySelector('.js-cart-items');
@@ -56,3 +60,7 @@ document.querySelector('.js-back').addEventListener(
         window.history.back();
     }
 );
+
+document.querySelector('.js-sub-total').innerHTML = `$${subTotal}`;
+
+document.querySelector('.Total').innerHTML = `$${total}`;

@@ -1,3 +1,4 @@
+
 let current = 0;
 const slides = document.querySelectorAll('.slide');
 function showSlide(n) {

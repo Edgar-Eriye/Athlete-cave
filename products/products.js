@@ -862,7 +862,7 @@ export const underArmourProducts  = [
             reviews: '79',
             rating: '8/10'
         },
-        quantity: 0,
+        quantity: 1,
     },
     {
         brand: 'underarmour',
@@ -899,8 +899,9 @@ export const vansProducts = [
             reviews: '79',
             rating: '8/10'
         },
-        quantity: 0,
-        inventory: 9
+        quantity: 1,
+        inventory: 9,
+        color: 'Black/White'
     },
     {
         brand:'VANS',
@@ -917,8 +918,9 @@ export const vansProducts = [
             reviews: '79',
             rating: '8/10'
         },
-        quantity: 0,
-        inventory: 22
+        quantity: 1,
+        inventory: 22,
+        color: 'Black/White/Muddy Brown'
     },
     {
         brand:'VANS',
@@ -935,8 +937,9 @@ export const vansProducts = [
             reviews: '79',
             rating: '8/10'
         },
-        quantity: 0,
-        inventory: 3
+        quantity: 1,
+        inventory: 3,
+        color: 'Light Brown/White'
     }
 ];
 
