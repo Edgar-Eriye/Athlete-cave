@@ -1,19 +1,28 @@
+import Swiper from 'https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.mjs';
 
-let current = 0;
-const slides = document.querySelectorAll('.slide');
-function showSlide(n) {
-    slides.forEach(s => s.style.display = 'none');
-    current = (n + slides.length) % slides.length;
-    slides[current].style.display = 'block';
-}
-
-function moveSlide(n) {
-    showSlide(current + n);
-}
-
-showSlide(0);
-
-setInterval(() => moveSlide(1), 4000);
+const swiper = new Swiper(".heroSwiper", {
+    loop: true,
+    speed: 1000,
+    autoplay: {
+        delay: 5000,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: false
+    },
+    navigation: {
+        nextEl:
+        ".swiper-button-next",
+        prevEl: ".swiper-button-prev"
+    },
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true
+    },
+    slidesPerView: 1,
+    spaceBetween: 0,
+    keyboard: {
+        enabled: true
+    }
+});
 
 /*
 const menu = document.getElementById('products-menu');

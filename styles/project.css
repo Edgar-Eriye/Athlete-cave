@@ -1,13 +1,13 @@
 body{
     font-family: 'Montserrat';
     font-size: 15px;
-    padding: 0px;
+    position: relative;
 }
 
 * {
     margin: 0;
-    padding: 0;
     box-sizing: border-box;
+    margin-right: 0px;
 }
 
 .navbar {
@@ -51,7 +51,7 @@ body{
     visibility: hidden;
     transform: translateY(-12px);
 
-    transition: 
+    transition:
         opacity 0.35s ease,
         transform 0.35s ease,
         visibility 0.35s;
@@ -59,7 +59,7 @@ body{
     z-index: 11;
 }
 
-.nav-item.active .dropdown{
+.nav-item.active .dropdown {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
@@ -106,6 +106,581 @@ body{
     visibility: visible;
 }
 
+.popup {
+    position: fixed;
+    top: 120px;
+    right: 450px;
+    z-index: 14;
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    height: 480px;
+    width: 440px;
+    padding: 20px 10px 20px 10px;
+    background-color: white;
+}
+
+.popup h2{
+    width: 400px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.popup p {
+    margin-bottom: 10px;
+}
+
+.popup input {
+    width: 100%;
+    height: 50px;
+    border-style: solid;
+    border-width: 1px;
+    padding: 6px;
+    margin-bottom: 30px;
+    font-family: 'Montserrat';
+}
+
+.popup input::placeholder{
+    font-family: 'Montserrat';
+}
+
+.submit-button {
+    width: 100%;
+    height: 60px;
+    padding: 10px;
+    color: white;
+    background-color: black;
+    border-style: none;
+    cursor: pointer;
+    font-family: 'Montserrat';
+}
+
+.close-button{
+    height: 30px;
+    width: 30px;
+    padding: 0px;
+    background-color: black;
+    border-style: solid;
+    cursor: pointer;
+    display: flex;
+    justify-self: end;
+    margin-bottom: 10px;
+}
+
+.close-button img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.popup-offers {
+    color: green;
+}
+
+.shoe-box {
+    width: 300px;
+    height: 350px;
+    border: white solid 1px;
+    display: grid;
+    grid-template-rows: 250px 1fr;
+}
+
+.shoe-box:hover {
+    cursor: pointer;
+}
+
+.shoes-div {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    row-gap: 10px;
+    text-align: center;
+    margin-bottom: 8px;
+    justify-content: space-evenly;
+    padding-left: 10px;
+}
+
+.shoe-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.15s;
+}
+
+.shoes-info {
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    justify-self: center;
+}
+
+.shoes-text {
+    font-weight: 800;
+    margin: 3px;
+}
+
+.shoes-link {
+    color: black;
+    text-decoration: none;
+}
+
+.brands-div {
+    width: 800px;
+    height: 200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 100px 100px;
+    column-gap: 10px;
+    row-gap: 10px;
+    justify-self: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.brands-icon {
+    width: 200px;
+    height: 100px;
+    text-align: center;
+    align-items: center;
+    box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    background-color: transparent;
+    border: solid black 1px;
+}
+
+.brands-image {
+    height: 100%;
+    width: 100%;
+    object-fit: scale-down;
+}
+
+.Whats-hot-header {
+    font-family: 'Capture it';
+    font-weight: 800;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.Whats-hot-tab {
+    height: 350px;
+    display: grid;
+    grid-template-columns: 320px 320px 320px 320px;
+    column-gap: 4px;
+    justify-content: space-evenly;
+}
+
+.Whats-hot-box {
+    width: 100%;
+    height: 350px;
+    position: relative;
+}
+
+.Whats-hot-info {
+    position: absolute;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-top: 5px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.Whats-hot-info p {
+    font-weight: bold;
+    font-size: 24px;
+    margin: 0px;
+    margin-bottom: 5px;
+}
+
+.shop-now {
+    font-family: 'Montserrat';
+    font-size: 15px;
+    color: white;
+    padding: 8px 8px 8px 8px;
+    background-color: black;
+    border-style: none;
+    font-weight: bold;
+    height: 50px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.shop-now a {
+    text-decoration: none;
+    color: white;
+}
+
+.Whats-hot-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero {
+    width: 100%;
+    height: 650px;
+}
+
+.heroSwiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    position: relative;
+    overflow: hidden;
+}
+
+/*Background image*/
+
+.swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    inset: 0;
+}
+
+/*Dark Overlay*/
+
+/*Text content*/
+.hero-content {
+    position: absolute;
+    z-index: 2;
+    bottom: 100px;
+    left: 8%;
+
+    color: white;
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    line-height: 1;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.hero-content button {
+    border: none;
+    background: white;
+    color: black;
+
+    padding: 14px 28px;
+    border-radius: 30px;
+
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    color: white;
+}
+
+.swiper-pagination-bullet {
+    background: white;
+    opacity: 0.6;
+}
+
+.swiper-pagination-bullet-active {
+    opacity: 1;
+}
+
+.update {
+    background-image: url("../images/Argentina-26-World-Cup-Jersey.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.update div {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    justify-content: space-between;
+    row-gap: 420px;
+    text-align: center;
+}
+
+.update p {
+    font-weight: 900;
+    font-size: 26px;
+    color: white;
+    flex: 1;
+}
+
+.update a {
+    color: red;
+    text-decoration: none;
+    background-color: rgb(1, 1, 61);
+    padding: 0px 4px;
+}
+
+/*Mobile responsiveness*/
+
+@media (max-width: 768px) {
+    *{
+        margin-right: 0px;
+    }
+
+    .hero {
+        height: 500px;
+    }
+
+    .hero-content {
+        left: 6%;
+        right: 6%;
+        bottom: 75px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .swiper-button-next,
+    .swiper-button-prev {
+        display: none;
+    }
+
+    .shoes-div {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;
+        row-gap: 10px;
+        text-align: center;
+        margin-bottom: 8px;
+    }
+
+    .shoe-box {
+        width: 190px;
+        height: 280px;
+        display: grid;
+        grid-template-rows: 180px 1fr;
+    }
+
+    .shoe-box:hover {
+        cursor: pointer;
+    }
+
+    .brands-div {
+        width: 380px;
+        height: 416px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 100px 100px 100px 100px;
+        column-gap: 4px;
+        row-gap: 4px;
+        justify-self: center;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .brands-icon {
+        width: 180px;
+        height: 100px;
+        text-align: center;
+        align-items: center;
+        box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.5);
+        cursor: pointer;
+        background-color: transparent;
+        border: solid black 1px;
+    }
+
+    .brands-image {
+        height: 100%;
+        width: 100%;
+        object-fit: scale-down;
+    }
+
+    .Whats-hot-tab {
+        height: 620px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        column-gap: 4px;
+        justify-content: space-around;
+    }
+
+    .Whats-hot-box {
+        width: 190px;
+        height: 300px;
+        position: relative;
+    }
+
+    .Whats-hot-info {
+        position: absolute;
+        padding-bottom: 10px;
+        padding-left: 10px;
+        padding-top: 5px;
+        bottom: 0px;
+        left: 0px;
+        right: 0px;
+        color: white;
+        background-color: rgba(0, 0, 0, 0.5);
+    }
+
+    .Whats-hot-info p {
+        font-weight: bold;
+        font-size: 24px;
+        margin: 0px;
+        margin-bottom: 5px;
+    }
+
+    .shop-now {
+        font-family: 'Montserrat';
+        font-size: 15px;
+        color: white;
+        padding: 8px 8px 8px 8px;
+        background-color: black;
+        border-style: none;
+        font-weight: bold;
+        height: 50px;
+        border-radius: 25px;
+        cursor: pointer;
+    }
+
+    .shop-now a {
+        text-decoration: none;
+        color: white;
+    }
+
+    .Whats-hot-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .popup {
+        opacity: 0;
+        position: fixed;
+        top: 40px;
+        right: 120px;
+        z-index: 14;
+        border-style: solid;
+        border-width: 1px;
+        border-color: black;
+        height: 420px;
+        width: 400px;
+        padding: 20px 10px 20px 10px;
+        background-color: white;
+    }
+
+    .popup h2 {
+        width: 400px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .popup p {
+        margin-bottom: 10px;
+    }
+
+    .popup input {
+        width: 100%;
+        height: 50px;
+        border-style: solid;
+        border-width: 1px;
+        padding: 6px;
+        margin-bottom: 10px;
+        font-family: 'Montserrat';
+    }
+
+    .popup input::placeholder {
+        font-family: 'Montserrat';
+    }
+
+    .submit-button {
+        width: 100%;
+        height: 60px;
+        padding: 10px;
+        color: white;
+        background-color: black;
+        border-style: none;
+        cursor: pointer;
+        font-family: 'Montserrat';
+    }
+
+    .close-button {
+        height: 30px;
+        width: 30px;
+        padding: 0px;
+        background-color: black;
+        border-style: solid;
+        cursor: pointer;
+        display: flex;
+        justify-self: end;
+        margin-bottom: 10px;
+    }
+
+    .close-button img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .popup-offers {
+        color: green;
+    }
+
+    .navbar{
+        display: none;
+    }
+
+    .nav-item {
+        height: 65px;
+        display: none;
+        align-items: center;
+    }
+
+    .update {
+        background-image: url("../images/Argentina-26-World-Cup-Jersey.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+
+        height: 400px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .update div {
+        display: grid;
+        grid-template-rows: 1fr 1fr;
+        justify-content: space-between;
+        row-gap: 160px;
+        text-align: center;
+    }
+
+    .update p {
+        font-weight: 900;
+        font-size: 2dvh;
+        color: white;
+        flex: 1;
+    }
+
+    .update a {
+        color: red;
+        text-decoration: none;
+        background-color: rgb(1, 1, 61);
+        padding: 0px 4px;
+    }
+}
+
 .header-section-3{
     display: flex;
     align-items: center;
@@ -148,143 +723,16 @@ body{
     align-content: end;
 }
 
-.search-bar{
-    min-width: 0px;
-    max-width: 350px;
-    height: 50px;
-    padding: 10px;
-    border-style: solid;
-    border-radius: 50px;
-    border-width: 1px;
-    font-size: 15px;
-    font-family: 'Montserrat';
-    font-weight: bold;
-    background-color: transparent;
-}
-
-
 .Header-1{
     font-family: 'Capture it', 'Arial';
     font-weight: bold;
     margin-right: 30px;
 }
 
-.dark-theme{
-    background-color: black;
-    color: white;
-}
-
-.landing{
-    display: grid;
-    height: 650px;
-    margin-bottom: 20px;
-    position: relative;
-    max-width: 100%;
-    margin-bottom: 40px;
-    overflow: hidden;
-}
-
-.landing-image{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center bottom;
-
-}
-
-.landing-description {
-    position: absolute;
-    background: rgba(0, 0, 0, 0.5);
-    left: 0px;
-    right: 0px;
-    bottom: 0px;
-    color: white;
-    padding-bottom: 30px;
-    padding-top: 30px;
-    padding-left: 10px;
-}
-
-.prev,
-.next{
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    background: rgba(0, 0, 0, 0.5);
-    color: white;
-    border: none;
-    padding: 10px;
-    cursor: pointer;
-}
-
-.next{
-    right: 0;
-}
-
-.Whats-hot-header{
-    font-family: 'Capture it';
-    font-weight: 800;
-}
-
-.Whats-hot-tab{
-    height: 350px;
-    display: grid;
-    grid-template-columns: 320px 320px 320px 320px;
-    column-gap: 4px;
-    justify-content: space-evenly;
-}
-
-.Whats-hot-box{
-    width: 100%;
-    height: 350px;
-    position: relative;
-}
-
-.Whats-hot-info {
-    position: absolute;
-    padding-bottom: 10px;
-    padding-left: 10px;   
-    padding-top: 5px; 
-    bottom: 0px;
-    left: 0px;
-    right: 0px;
-    color: white;
-    background-color: rgba(0, 0, 0, 0.5);
-}
-
-.Whats-hot-info p {
-    font-weight: bold;
-    font-size: 24px;
-    margin: 0px;
-    margin-bottom: 5px;
-}
-.shop-now{
-    font-family: 'Montserrat';
-    font-size: 15px;
-    color: white;
-    padding: 8px 8px 8px 8px;
-    background-color: black;
-    border-style: none;
-    font-weight: bold;
-    height: 50px;
-    border-radius: 25px;
-    cursor: pointer;
-}
-
-.shop-now a {
-    text-decoration: none;
-    color: white;
-}
-
-.Whats-hot-image{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
 .offers-display{
     background-color: gray;
     color: white;
-    height: 19px;
+    height: 60px;
     padding: 20px 0px 20px 0px;
     text-align: center;
     align-items: end;
@@ -292,35 +740,6 @@ body{
     margin-top: 30px;
 }
 
-.brands-div{
-    width: 800px;
-    height: 200px;
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-    grid-template-rows: 100px 100px;
-    column-gap: 10px;
-    row-gap: 10px;
-    justify-self: center;
-    margin-top: 40px;
-    margin-bottom: 40px;
-}
-
-.brands-icon{
-    width: 200px;
-    height: 100px;
-    text-align: center;
-    align-items: center;
-    box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.5);
-    cursor: pointer;
-    background-color: transparent;
-    border: solid black 1px;
-}
-
-.brands-image{
-    height: 100%;
-    width: 100%;
-    object-fit: scale-down;
-}
 
 .opts{
     border: none;
@@ -370,100 +789,24 @@ body{
 
 }
 
-.shoe-box{
-    width: 300px; 
-    height: 350px;
-    border: white solid 1px ;
-    display: grid;
-    grid-template-rows: 250px 1fr;
-}
 
-.shoe-box:hover{
-    cursor: pointer;
-}
 
-.shoes-div{
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-    grid-template-rows: 1fr 1fr;
-    row-gap: 10px;
-    text-align: center;
-    margin-bottom: 8px;
-    justify-content: space-around;
-}
 
-.shoe-image{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: 0.15s;
-}
-
-.shoe-image:hover{
-    zoom: 1;
-}
-
-.shoes-info{
-    display: grid;
-    grid-template-rows: 1fr 1fr 1fr;
-    justify-self: center;
-}
-
-.shoes-text{
-    font-weight: 800;
-    margin: 3px;
-}
-
-.shoes-link{
-    color: black;
-    text-decoration: none;
-}
-
-.update{
-    background-image: url("../images/Argentina-26-World-Cup-Jersey.jpg");
-    background-size: cover;
-    background-repeat: no-repeat;
-
-    height: 600px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-
-.update div{
-    display: grid;
-    grid-template-rows: 1fr 1fr;
-    justify-content: space-between;
-    row-gap: 420px;
-    text-align: center;
-}
-
-.update p{
-    font-weight: 900;
-    font-size:  26px;
-    color: white;
-    flex: 1;
-}
-
-.update a{
-    color: red;
-    text-decoration: none;
-    background-color: rgb(1, 1, 61);
-    padding: 0px 4px;
-}
 
 
 .others{
-
     background-color: gray;
-    background: image('images/nike-logo-in-clouds-4k-5l.jpg');
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    grid-auto-rows: 1fr;
+    grid-template-rows: 1fr 200px 60px;
+    row-gap: 10px;
     column-gap: 10px;
     padding: 10px 10px;    
     padding-top: 40px;
+}
+
+.others-legal-agreements{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
 }
 
 .others p{
@@ -492,4 +835,4 @@ body{
     height: 50px;
     border-radius: 25px;
     cursor: pointer;
-}
+};

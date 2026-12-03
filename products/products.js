@@ -236,9 +236,27 @@ export const nikeProducts = [
         inventory: 9
     },
     {
-        brand:'NIKE',
+        brand: 'NIKE',
         index: 13,
         id: 14,
+        name: {
+            shortName: 'Nike Caitlin 1',
+            longName: 'Nike Caitlin 1 GS'
+        },
+        image: '../images/CAITLIN+1+GS-2026-11-25T225131.272.png.jpg',
+        priceCents: 7999,
+        factor: 'Grippy',
+        ratings: {
+            reviews: '79',
+            rating: '8/10'
+        },
+        quantity: 0,
+        inventory: 9
+    },
+    {
+        brand:'NIKE',
+        index: 14,
+        id: 15,
         name: {
             shortName: 'Nike Jr Superfly 11 Club FG',
             longName: 'Nike Jr Superfly 11 Club FGMG- Kylian Mbappe'
@@ -255,8 +273,8 @@ export const nikeProducts = [
     },
     {
         brand:'NIKE',
-        index: 14,
-        id: 15,
+        index: 15,
+        id: 16,
         name: {
             shortName: 'Nike Air Zoom Pegasus 42',
             longName: 'Nike Air Zoom Pegasus 42 Gore-Tex'
@@ -291,6 +309,8 @@ export const adidasProducts = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'Black/Red',
     },
     {
         number: 1,
@@ -309,6 +329,8 @@ export const adidasProducts = [
             rating: '8/10'
         },
         quantity: 1,
+        inventory: 9,
+        color: 'Black/White'
     },
     {
         number: 2,
@@ -327,6 +349,8 @@ export const adidasProducts = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'White/Dark Blue/Light Blue'
     },
     {
         number: 0,
@@ -345,6 +369,8 @@ export const adidasProducts = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'White/Pink/Black',
     },
     {
         number: 0,
@@ -363,6 +389,8 @@ export const adidasProducts = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'Green/Black/White/Yellow',
     },
     {
         number: 0,
@@ -381,6 +409,8 @@ export const adidasProducts = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'White/Grey/Black/Muddy Brown',
     },
     {
         number: 0,
@@ -399,6 +429,8 @@ export const adidasProducts = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'Black/Bright Green',
     },
     {
         number: 0,
@@ -417,6 +449,8 @@ export const adidasProducts = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'White/Off White',
     },
     {
         number: 0,
@@ -435,6 +469,8 @@ export const adidasProducts = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'Red/Off White/Black',
     }
 ];
 
@@ -652,6 +688,8 @@ export const newBalanceProducts = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'Black/Bright Pink'
     },
     {
         brand: 'NEWBALANCE',
@@ -668,6 +706,8 @@ export const newBalanceProducts = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'White/Gray/Jet Black',
     },
     {
         brand: 'NEWBALANCE',
@@ -684,6 +724,8 @@ export const newBalanceProducts = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'White/Bright Pink',
     },
     {
         brand: 'NEWBALANCE',
@@ -700,6 +742,8 @@ export const newBalanceProducts = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'White/Pale Blue/Electric Green'
     },
     {
         brand: 'NEWBALANCE',
@@ -716,6 +760,26 @@ export const newBalanceProducts = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'White/Black',
+    },
+    {
+        brand: 'NEWBALANCE',
+        id: 6,
+        name: {
+            shortName: 'New Balance 530',
+            longName: 'New Balance 530'
+        },
+        image: '../images/mr530asm_nb_02_i.jpg',
+        priceCents: 9499,
+        factor: 'Grippy',
+        ratings: {
+            reviews: '79',
+            rating: '8/10'
+        },
+        quantity: 0,
+        inventory: 9,
+        color: 'Off White/Brown'
     }
 ];
 
@@ -735,6 +799,8 @@ export const underArmourProducts  = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'Purple/White',
     },
     {
         brand: 'underarmour',
@@ -751,6 +817,8 @@ export const underArmourProducts  = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'Purple/Bright Purple',
     },
     {
         brand: 'underarmour',
@@ -767,6 +835,8 @@ export const underArmourProducts  = [
             rating: '8/10'
         },
         quantity: 0,
+        inventory: 9,
+        color: 'Black/White',
     },
     {
         brand: 'underarmour',
@@ -901,7 +971,11 @@ export const vansProducts = [
         },
         quantity: 1,
         inventory: 9,
-        color: 'Black/White'
+        color: 'Black/White',
+        sizes: [
+            ''
+        ],
+        deliveryDate:''
     },
     {
         brand:'VANS',
@@ -920,7 +994,8 @@ export const vansProducts = [
         },
         quantity: 1,
         inventory: 22,
-        color: 'Black/White/Muddy Brown'
+        color: 'Black/White/Muddy Brown',
+        deliveryDate: ''
     },
     {
         brand:'VANS',
@@ -939,7 +1014,8 @@ export const vansProducts = [
         },
         quantity: 1,
         inventory: 3,
-        color: 'Light Brown/White'
+        color: 'Light Brown/White', 
+        deliveryDate: ''
     }
 ];
 
@@ -948,8 +1024,8 @@ export const jordanProducts = [
         brand: 'jordan',
         id: 1,
         name: {
-            shortName: 'Nike Jr Phantom 6 Low AG',
-            longName: 'Nike Jr Phantom 6 Low Academy AG'
+            shortName: 'Jordan Spizike G',
+            longName: 'Jordan Spizike G NRG'
         },
         image: '../images/JORDAN+SPIZIKE+G+NRG.jpeg',
         priceCents: 7999,
@@ -958,6 +1034,7 @@ export const jordanProducts = [
             reviews: '79',
             rating: '8/10'
         },
+        color: 'White/Dark Green/Leopard Skin',
         quantity: 0,
     },
     {
@@ -974,14 +1051,15 @@ export const jordanProducts = [
             reviews: '79',
             rating: '8/10'
         },
+        color: 'White/Leopard Skin/Jet Black',
         quantity: 0,
     },
     {
         brand: 'jordan',
         id: 3,
         name: {
-            shortName: 'Nike Jr Phantom 6 Low AG',
-            longName: 'Nike Jr Phantom 6 Low Academy AG'
+            shortName: 'Jordan Legacy 312 Low',
+            longName: 'Jordan Legacy 312 Low MCS'
         },
         image: '../images/JORDAN+LEGACY+312+LOW+MCS.jpeg',
         priceCents: 7999,
@@ -990,14 +1068,15 @@ export const jordanProducts = [
             reviews: '79',
             rating: '8/10'
         },
+        color: 'White/Maroon/Leopard Skin/Jet Black',
         quantity: 0,
     },
     {
         brand: 'jordan',
         id: 4,
         name: {
-            shortName: 'Nike Jr Phantom 6 Low AG',
-            longName: 'Nike Jr Phantom 6 Low Academy AG'
+            shortName: 'Jordan 12 Retro',
+            longName: 'Jordan 12 Retro'
         },
         image: '../images/JORDAN+12+RETRO+(PS).jpeg',
         priceCents: 7999,
@@ -1006,14 +1085,15 @@ export const jordanProducts = [
             reviews: '79',
             rating: '8/10'
         },
+        color: 'White/Dark Green',
         quantity: 0,
     },
     {
         brand: 'jordan',
         id: 5,
         name: {
-            shortName: 'Nike Jr Phantom 6 Low AG',
-            longName: 'Nike Jr Phantom 6 Low Academy AG'
+            shortName: 'Jordan 9 Retro',
+            longName: 'Jordan 9 Retro'
         },
         image: '../images/JORDAN+9+RETRO+(PS).jpeg',
         priceCents: 7999,
@@ -1022,14 +1102,15 @@ export const jordanProducts = [
             reviews: '79',
             rating: '8/10'
         },
+        color: 'White/Jet Black/Red',
         quantity: 0,
     },
     {
         brand: 'jordan',
         id: 6,
         name: {
-            shortName: 'Nike Jr Phantom 6 Low AG',
-            longName: 'Nike Jr Phantom 6 Low Academy AG'
+            shortName: 'Jordan 6 Retro Low',
+            longName: 'Jordan 6 Retro Low FEM GP'
         },
         image: '../images/JORDAN+6+RETRO+LOW+FEM+GP.jpeg',
         priceCents: 7999,
@@ -1038,14 +1119,15 @@ export const jordanProducts = [
             reviews: '79',
             rating: '8/10'
         },
+        color: 'Black/Light Purple/Leopard Skin',
         quantity: 0,
     },
     {
         brand: 'jordan',
         id: 7,
         name: {
-            shortName: 'Nike Jr Phantom 6 Low AG',
-            longName: 'Nike Jr Phantom 6 Low Academy AG'
+            shortName: 'Jordan 4 Retro',
+            longName: 'Jordan 4 Retro'
         },
         image: '../images/JORDAN+4+RETRO+(PS).jpeg',
         priceCents: 7999,
@@ -1054,6 +1136,24 @@ export const jordanProducts = [
             reviews: '79',
             rating: '8/10'
         },
+        color: 'White/Yellow/Black',
+        quantity: 0,
+    },
+    {
+        brand: 'jordan',
+        id: 8,
+        name: {
+            shortName: 'Jordan Luka 5',
+            longName: 'Jordan Luka 5'
+        },
+        image: '../images/JORDAN+LUKA+5.jpeg',
+        priceCents: 7999,
+        factor: 'Grippy',
+        ratings: {
+            reviews: '79',
+            rating: '8/10'
+        },
+        color: 'White/Gold/Bright Purple',
         quantity: 0,
     }
 ];

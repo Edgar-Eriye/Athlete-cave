@@ -1,5 +1,14 @@
 import { nikeProducts, adidasProducts , pumaProducts, vansProducts, underArmourProducts, skechersProducts, newBalanceProducts, jordanProducts } from "../products/products.js";
 
+import dayjs from 'https://cdn.jsdelivr.net/npm/dayjs@1.11.23/+esm';
+
+console.log(dayjs());
+console.log(dayjs().format('D, MMMM, YYYY'));
+const day = dayjs();
+console.log(day);
+const today = day.format('D dddd, MMMM, YYYY');
+console.log(today);
+
 const params = new URLSearchParams(window.location.search);
 
 const brand = params.get('brand');
@@ -84,13 +93,14 @@ if (product && bodyElement) {
             </div>
             <div>
                 <h1>Description</h1>
+                <h2>Sizes</h2>
             </div>
         </div>
     </div>
 
 
     <button class="back-button js-back-button">Back</button>
-    <button class="products-button js-view-orders">
+    <button class="products-button js-view-cart">
         <img src="images/shopping_cart_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" class="add-icon">
     </button>
 
@@ -185,9 +195,7 @@ const dropDownElement = document.querySelector('.js-dropdown');
 const closeDropdown = document.querySelector('.js-close-button');
 
 document.querySelector('.js-place-order').addEventListener('click', () => {
-    dropDownElement.classList.add('visible');
-    dropDownElement.classList.add('animate');
-    addToCart(product.id);
+    placeOrder(product.id);
 })
 
 export function addToCart(productId) {
@@ -208,6 +216,7 @@ export function addToCart(productId) {
 
     else {
         cart.push(product);
+        product.quantity +=1;
     }
 
     dropDownElement.classList.add('visible');
@@ -218,16 +227,32 @@ export function addToCart(productId) {
     return localStorage.setItem("cart", JSON.stringify(cart));
 };
 
-export function placeOrder() {
-    const cart = JSON.parse(localStorage.getItem("cart"));
+export function placeOrder(productId) {
+    //const cart = JSON.parse(localStorage.getItem("cart"));
+    product.deliveryDate = today;
+    let matchingItem;
 
-    const orders = [];
+    const orders = JSON.parse(localStorage.getItem("Orders"));
 
-    orders.push(product);
+    orders.forEach(order => {
+        if(productId === order.id){
+            matchingItem = order;
+        }
+    });
 
-    localStorage.setItem('Orders', JSON.stringify(orders));
+    if(!matchingItem) {
+        orders.push(product);
+    }
+
+    dropDownElement.classList.add('visible');
+    dropDownElement.classList.add('animate');
+
     console.log(orders);
-}
+    return localStorage.setItem('Orders', JSON.stringify(orders));
+    
+};
+
+
 
 document.querySelector('.js-add-to-cart').addEventListener('click', () => {
     addToCart(product.id);
@@ -301,3 +326,9 @@ reduceButton.addEventListener(
         reduceQuantity();
     }
 );
+
+document.querySelector('.js-view-cart').addEventListener(
+    'click', () => {
+        window.location.href= `cart.html`;
+    }
+)

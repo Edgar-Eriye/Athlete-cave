@@ -3,13 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
     <link rel="stylesheet" href="styles\project.css">
+    <link rel="stylesheet" href="your/path/sidebarjs.css">
+    
+
     <title>Document</title>
 </head>
 <body class="js-body">
-    <div class="popup">
 
-    </div>
 
     <nav class="navbar">
         <div class="nav-item" id="products-menu">
@@ -86,7 +89,7 @@
             </div>
         </div>
 
-        <a href="">Deals & Collections</a>
+        <a href="deals.html">Deals & Collections</a>
         <h1 class="Header-1">Athletes' Cave</h1>
         
         <a href="cart.html">Cart</a>
@@ -97,23 +100,89 @@
 
     <div class="backdrop" id="backdrop"></div>
 
-    <div class="landing">
-        <div class="slide">
-            <img src="images/NBA_MERCH.jpg" alt="" class="landing-image">
-            <div class="landing-description">
-                <h2>Check out our upcoming collection on sports goods</h2>
-            </div>
+        <div class="popup">
+            <button class="close-button">
+                <img src="images/close_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+            </button>
+            <h2>Subscribe to Our Membership Plan and gain access to:</h2>
+            <p class="popup-offers">Free Shipping</p>
+            <p class="popup-offers">Exclusive Discounts on incoming drops</p>
+            <p class="popup-offers">Pre-order access as early as 2-weeks</p>
+            <p class="popup-offers">Premium Offers on Authentic Sports Goods</p>
+            <p>And more...</p>
+            <p>Just Type in Your</p>
+            <form action="">
+                <input type="text" placeholder="E-mail Here">
+                <button class="submit-button">Submit</button>
+            </form>
         </div>
-        <div class="slide">
-            <img src="images/wc26_ball.jpg" alt="" class="landing-image">
-            <div class="landing-description">
-                <h2>Check out the Adidas Trionda and more from the WC 26 pack</h2>
-            </div>
-        </div>
-        <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
-        <button class="next" onclick="moveSlide(1)">&#10095;</button>
 
-    </div>
+    <section class="hero">
+        <div class="swiper heroSwiper">
+            <div class="swiper-wrapper">
+                <!--Slide 1-->
+                <div class="swiper-slide">
+                    <img src="images/jnrbljdils3drsy6hps9.png" alt="">
+                    <div class="hero-content">
+                        <h1>Preds or F50</h1>
+                        <p>Dominate Either way</p>
+                        <button>Shop Now</button>
+                    </div>
+                </div>
+
+                <!--Slide 2-->
+                <div class="swiper-slide">
+                    <img src="images/image.jpg" alt="">
+                    <div class="hero-content">
+                        <h1>MERCURIALS, PRECISION AND GOALS</h1>
+                        <p>Boot up like the World's BESTS</p>
+                        <button>Shop Now</button>
+                    </div>
+                </div>
+    
+                <!--Slide 3-->
+                <div class="swiper-slide">
+                    <img src="images/wc26_ball.jpg" alt="">
+                    <div class="hero-content">
+                        <h1>QUALITY</h1>
+                        <p>Check out the Trionda and more from the WC26 pack</p>
+                        <button>Shop Now</button>
+                    </div>
+                </div>
+    
+                
+
+                <!--Slide 4-->
+                <div class="swiper-slide">
+                    <img src="images/UMA-MB.06-Puerto-Rico-03.webp" alt="">
+                    <div class="hero-content">
+                        <h1>MB. MOTION</h1>
+                        <p>Ball like Melo with the Puma MB. 06</p>
+                        <button>Shop Now</button>
+                    </div>
+                </div>
+
+                <!--Slide 5-->
+                <div class="swiper-slide">
+                    <img src="images/001_nike-tiempo-maestro-is-the-creative-attackers-choice-for-elite-dribbling-performance/004_nike-tiempo-maestro-1.jpg" alt="">
+                    <div class="hero-content">
+                        <h1>CREATED FOR BRILLIANCE</h1>
+                        <p>Backtrack defenders with the Tiempo Maestro</p>
+                        <button>Shop Now</button>
+                    </div>
+                </div>
+    
+            </div>
+    
+            <!--Navigation arrows-->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+    
+            <!--Pagination-->
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
     <main>
         <h1 class="Whats-hot-header">What's Hot</h1>
         <div class="Whats-hot-tab">
@@ -178,11 +247,11 @@
             </button>
         
 
-        <button class="brands-icon">
-            <a href="brands-page/jordan-page.html">
-                <img src="images/air-jordan-seeklogo.png" alt="" class="brands-image">
-            </a>
-        </button>
+            <button class="brands-icon">
+                <a href="brands-page/jordan-page.html">
+                    <img src="images/air-jordan-seeklogo.png" alt="" class="brands-image">
+                </a>
+            </button>
 
         
             <button class="brands-icon">
@@ -208,17 +277,17 @@
             </button>
         
 
-        <button class="brands-icon">
-            <a href="brands-page/skechers-page.html">
-                <img src="images\sk7skec5c4-skechers-logo-skechers-logo-preview-queen-creek-marketplace.png" alt="" class="brands-image">
-            </a>
-        </button>
+            <button class="brands-icon">
+                <a href="brands-page/skechers-page.html">
+                    <img src="images\sk7skec5c4-skechers-logo-skechers-logo-preview-queen-creek-marketplace.png" alt="" class="brands-image">
+                </a>
+            </button>
 
-        <button class="brands-icon">
-            <a href="brands-page/under-armour-page.html">
-                <img src="images/Under_Armour-Logo-PNG9.png" alt="" class="brands-image">
-            </a>
-        </button>
+            <button class="brands-icon">
+                <a href="brands-page/under-armour-page.html">
+                    <img src="images/Under_Armour-Logo-PNG9.png" alt="" class="brands-image">
+                </a>
+            </button>
     </div>
     
     <section class="catalogue">
@@ -248,9 +317,9 @@
             <div class="shoe-box js-shoe-box " data-brand="Nike" onclick="
                 viewProduct('prod-2');
             ">
-                <img src="images\JR+PHANTOM+6+HIGH+ACAD+FGMG+T.jpeg" alt="" class="shoe-image">
+                <img src="images\CAITLIN+1+GS-2026-11-25T225131.272.png.jpg" alt="" class="shoe-image">
                 <div>
-                    <p class="shoes-text">Nike Jr Phantom 6</p>
+                    <p class="shoes-text">Nike Caitlin 1</p>
                     <p>$69.03</p>
                 </div>
             </div>
@@ -369,9 +438,9 @@
             </a>
             <a href="" class="shoes-link">
                 <div class="shoe-box">
-                    <img src="images\ANTHONY_EDWARDS_ADIFOAM_MULE_Black_KZ9167_00_plp_standard.jpg" alt="" class="shoe-image">
+                    <img src="images\31fcf1fce4acded187cb0db6618c46bc.jpg" alt="" class="shoe-image">
                     <div class="shoes-info">
-                        <p class="shoes-text">Adidas AE ADIFOAM Mule</p>
+                        <p class="shoes-text">Adidas F50</p>
                         <p class="shoes-text">GRIP</p>
                         <p class="shoes-text">$79.99</p>
                     </div>
@@ -581,33 +650,35 @@
     
     <section class="others">
         <div class="others-legal-agreements">
-            <p>LEGAL</p>
-            <a href="" class="others-legal">Licensing</a>
-            <a href="" class="others-legal">Terms and Conditions</a>
-            <a href="" class="others-legal">Privacy Policy</a>
-        </div>
+            <div>
+                <p>LEGAL</p>
+                <a href="" class="others-legal">Licensing</a>
+                <a href="" class="others-legal">Terms and Conditions</a>
+                <a href="" class="others-legal">Privacy Policy</a>
+            </div>
 
-        <div class="others-Stores">
-            <p>TOP STORES</p>
-            <a href="" class="others-about">Swansea</a>
-            <a href="" class="others-about">Madrid</a>
-            <a href="" class="others-about">London</a>
-            <a href="" class="others-about">Cape Town</a>
-            <a href="" class="others-about">Chicago</a>
-            <a href="" class="others-about">Marseille</a>
-            <a href="" class="others-about">Dubrovnik</a>
-        </div>
-
-        <div class="others-About">
-            <p>ABOUT</p>
-            <a href="" class="others-about">Mission</a>
-            <a href="" class="others-about">About Atheletes' Cave</a>
-            <a href="" class="others-about">Blog</a>
-            <a href="" class="others-about">Articles</a>
-            <a href="" class="others-about">Inspitation</a>
-            <a href="" class="others-about">Movements</a>
-            <a href="" class="others-about">Doings</a>
-            <a href="" class="others-about">Environmental Development</a>
+            <div class="others-Stores">
+                <p>TOP STORES</p>
+                <a href="" class="others-about">Swansea</a>
+                <a href="" class="others-about">Madrid</a>
+                <a href="" class="others-about">London</a>
+                <a href="" class="others-about">Cape Town</a>
+                <a href="" class="others-about">Chicago</a>
+                <a href="" class="others-about">Marseille</a>
+                <a href="" class="others-about">Dubrovnik</a>
+            </div>
+            
+            <div class="others-About">
+                <p>ABOUT</p>
+                <a href="" class="others-about">Mission</a>
+                <a href="" class="others-about">About Atheletes' Cave</a>
+                <a href="" class="others-about">Blog</a>
+                <a href="" class="others-about">Articles</a>
+                <a href="" class="others-about">Inspitation</a>
+                <a href="" class="others-about">Movements</a>
+                <a href="" class="others-about">Doings</a>
+                <a href="" class="others-about">Environmental Development</a>
+            </div>
         </div>
 
         <div class="others-About">
@@ -618,31 +689,12 @@
             <a href="" class="others-development">Articles</a>
         </div>
 
-        <p>Athletes' Cave 2022. All rights reserved.</p>
+        <div>
+            <p>Athletes' Cave 2022. All rights reserved.</p>
+        </div>
     </section>
 
-    <!-- Slider main container -->
-<div class="swiper">
-  <!-- Additional required wrapper -->
-  <div class="swiper-wrapper">
-    <!-- Slides -->
-    <div class="swiper-slide">Slide 1</div>
-    <div class="swiper-slide">Slide 2</div>
-    <div class="swiper-slide">Slide 3</div>
-    ...
-  </div>
-  <!-- If we need pagination -->
-  <div class="swiper-pagination"></div>
 
-  <!-- If we need navigation buttons -->
-  <div class="swiper-button-prev"></div>
-  <div class="swiper-button-next"></div>
-
-  <!-- If we need scrollbar -->
-  <div class="swiper-scrollbar"></div>
-</div>
-
-    
 </body>
 </html>
 

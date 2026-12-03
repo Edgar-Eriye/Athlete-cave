@@ -1,0 +1,62 @@
+*{
+    font-family: 'Montserrat';
+}
+
+.collections{
+    display: grid;
+    grid-template-rows: 1fr;
+    width: 1200px;
+    row-gap: 20px;
+    border-style: none;
+}
+
+.collection{
+    height: 330px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    display: flex;
+    flex-direction: row;
+    column-gap: 10px;
+}
+
+.image-container {
+    width: 300px;
+    height: inherit;
+    /*flex: 1;*/
+}
+
+.collection-image {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+
+}
+
+.collection-info{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: space-evenly;
+}
+
+.collection button{
+    background-color: black;
+    color: white;
+    border-style: none;
+    padding: 20px 0px 20px 0px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.back {
+    font-size: 15px;
+    font-family: 'Montserrat';
+    font-weight: bold;
+    padding: 6px 12px 6px 12px;
+    border-style: solid;
+    border-width: 1px;
+    background-color: transparent;
+    cursor: pointer;
+    width: 100px;
+}
